@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T17:52:59.379Z",
+  "updatedAt": "2026-11-29T18:23:28.481Z",
   "deals": [
     {
       "id": "ea1ca3638cbc6783",
@@ -822,23 +822,117 @@
       "ongoing": true
     },
     {
-      "id": "1d3f27863f72802e",
-      "title": "1001 Lives",
-      "description": "Your choices matter and change their destiny.",
+      "id": "a64b3f6528fcde5d",
+      "title": "Death Crown — itch.io edition",
+      "description": "Death Crown is a minimalistic RTS in 1bit style, where you will be Death sheself.",
       "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 100,
+      "originalPrice": 9.99,
+      "salePrice": 0.99,
+      "discountPercent": 90,
       "dealType": [
-        "online",
-        "free"
+        "online"
       ],
       "category": "entertainment",
       "location": "ships-to-ontario",
-      "url": "https://bimicerika.itch.io/1001-vies",
+      "url": "https://co5monaut.itch.io/death-crown",
       "endDate": "2026-12-02",
       "source": "itch-io-sales",
-      "scrapedAt": "2026-11-28T17:52:59.379Z",
+      "scrapedAt": "2026-11-29T18:23:28.481Z",
+      "currency": "USD"
+    },
+    {
+      "id": "df7ded1887457ef8",
+      "title": "Demonheart: Hunters",
+      "description": "Romance RPG, female protagonist",
+      "store": "itch.io",
+      "originalPrice": 19.99,
+      "salePrice": 5.99,
+      "discountPercent": 70,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://rollingcrown.itch.io/demonheart-hunters",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-29T18:23:28.481Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a0dac286cb16d7c9",
+      "title": "Arcade Spirits: The New Challengers",
+      "description": "A Romantic Comedy Narrative Game",
+      "store": "itch.io",
+      "originalPrice": 20,
+      "salePrice": 10,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://fictionfactorygames.itch.io/arcade-spirits-the-new-challengers",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-29T18:23:28.481Z",
+      "currency": "USD"
+    },
+    {
+      "id": "4f85afe40dfd9ef9",
+      "title": "Love the Guard, Be the King (complete)",
+      "description": "The Kingdom and its future monarch are in your hands. The choice is yours. Love the Guard or be the king?",
+      "store": "itch.io",
+      "originalPrice": 7.99,
+      "salePrice": 6.39,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ligianunes.itch.io/love-the-guard-be-the-king",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-29T18:23:28.481Z",
+      "currency": "USD"
+    },
+    {
+      "id": "8bddd46ec8448a41",
+      "title": "Power Drill Massacre (Early Access)",
+      "description": "A DRILLING good time!... a VHS era, low poly slasher (ps1 style survival horror)",
+      "store": "itch.io",
+      "originalPrice": 2.95,
+      "salePrice": 2.36,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://puppetcombo.itch.io/pdm",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-29T18:23:28.481Z",
+      "currency": "USD"
+    },
+    {
+      "id": "fbfa30187188c4fa",
+      "title": "Night of the Nun... aka Nun Massacre",
+      "description": "Say your PRAYERS!... a VHS era, low poly slasher (ps1 style survival horror)",
+      "store": "itch.io",
+      "originalPrice": 4.95,
+      "salePrice": 3.96,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://puppetcombo.itch.io/nun-massacre",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-29T18:23:28.481Z",
       "currency": "USD"
     },
     {
@@ -995,25 +1089,6 @@
       "currency": "USD"
     },
     {
-      "id": "6fb2f4087903f34d",
-      "title": "Labyrinth.os",
-      "description": "Lyrical Labyrinth Role Playing Game",
-      "store": "itch.io",
-      "originalPrice": 19.99,
-      "salePrice": 12.99,
-      "discountPercent": 35,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://dataerase.itch.io/labyrinthos",
-      "endDate": "2026-11-28",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-28T17:52:59.379Z",
-      "currency": "USD"
-    },
-    {
       "id": "f81b8d1053c0136b",
       "title": "Bewitching Sinners",
       "description": "A bewitching otome and BL dating sim",
@@ -1030,26 +1105,6 @@
       "endDate": "2026-12-02",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-28T17:52:59.379Z",
-      "currency": "USD"
-    },
-    {
-      "id": "28d7ee312aeec05f",
-      "title": "Smiling Terror",
-      "description": "90's Style Retro Survival Horror",
-      "store": "itch.io",
-      "originalPrice": 3.99,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://poisonicestudios.itch.io/smiling-terror",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
       "currency": "USD"
     },
     {
@@ -1339,25 +1394,6 @@
       "location": "ships-to-ontario",
       "url": "https://riftborne.itch.io/riftborne",
       "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
-      "id": "de0b72f2f49d9986",
-      "title": "Mesmalie",
-      "description": "An occult narrative adventure game",
-      "store": "itch.io",
-      "originalPrice": 8.99,
-      "salePrice": 7.19,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://orbitaldot.itch.io/mesmalie",
-      "endDate": "2026-12-04",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-27T19:14:45.223Z",
       "currency": "USD"
