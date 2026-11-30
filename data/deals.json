@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T18:23:28.481Z",
+  "updatedAt": "2026-11-30T22:59:23.720Z",
   "deals": [
     {
       "id": "ea1ca3638cbc6783",
@@ -822,6 +822,82 @@
       "ongoing": true
     },
     {
+      "id": "4f67c01d754efb79",
+      "title": "WitchWay",
+      "description": "A cute adventure full of puzzles!",
+      "store": "itch.io",
+      "originalPrice": 8,
+      "salePrice": 1.2,
+      "discountPercent": 85,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://gleeson.itch.io/witchway",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-30T22:59:23.720Z",
+      "currency": "USD"
+    },
+    {
+      "id": "cd9b8558d4e3ac3e",
+      "title": "Changeling",
+      "description": "An Urban Fantasy visual novel that explores romance within a dangerous paranormal community",
+      "store": "itch.io",
+      "originalPrice": 19.99,
+      "salePrice": 3.99,
+      "discountPercent": 80,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://steamberry.itch.io/changeling",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-30T22:59:23.720Z",
+      "currency": "USD"
+    },
+    {
+      "id": "31f00c676b6540de",
+      "title": "Tiny Logic",
+      "description": "Build a computer from transistors up, then make it run DOOM.",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 4.99,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://whoismuzzy.itch.io/tinylogic",
+      "endDate": "2026-12-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-30T22:59:23.720Z",
+      "currency": "USD"
+    },
+    {
+      "id": "54a1d88d8dd9985e",
+      "title": "Hot Wax 🔥",
+      "description": "Arcade puzzler with falling candles 🕯️",
+      "store": "itch.io",
+      "originalPrice": 8,
+      "salePrice": 4.8,
+      "discountPercent": 40,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://punkcake.itch.io/hotwax",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-11-30T22:59:23.720Z",
+      "currency": "USD"
+    },
+    {
       "id": "a64b3f6528fcde5d",
       "title": "Death Crown — itch.io edition",
       "description": "Death Crown is a minimalistic RTS in 1bit style, where you will be Death sheself.",
@@ -854,25 +930,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://rollingcrown.itch.io/demonheart-hunters",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-29T18:23:28.481Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a0dac286cb16d7c9",
-      "title": "Arcade Spirits: The New Challengers",
-      "description": "A Romantic Comedy Narrative Game",
-      "store": "itch.io",
-      "originalPrice": 20,
-      "salePrice": 10,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://fictionfactorygames.itch.io/arcade-spirits-the-new-challengers",
       "endDate": "2026-12-02",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-29T18:23:28.481Z",
@@ -1245,25 +1302,6 @@
       "currency": "USD"
     },
     {
-      "id": "6b410ae973f84d2a",
-      "title": "Depth of Extinction",
-      "description": "Explore a flooded world in this tactical RPG",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 7.49,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://hofstudios.itch.io/doe",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
       "id": "a2a37e06f2a9e9a8",
       "title": "Super Hexagon",
       "description": "A minimal action game by Terry Cavanagh, with music by Chipzel.",
@@ -1380,25 +1418,6 @@
       "currency": "USD"
     },
     {
-      "id": "98889e09c33f7a80",
-      "title": "Riftborne",
-      "description": "A classic terminal based 4x space strategy!",
-      "store": "itch.io",
-      "originalPrice": 7.99,
-      "salePrice": 6.39,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://riftborne.itch.io/riftborne",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
       "id": "24e6b62a11b1b88e",
       "title": "Kick The Piñata!",
       "description": "Grab your trusty bat and smash piñatas in this colorful and completely normal incremental game",
@@ -1413,25 +1432,6 @@
       "location": "ships-to-ontario",
       "url": "https://eduardscarpato.itch.io/kick-the-pinata",
       "endDate": "2026-12-10",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
-      "id": "5c0c5fc6df57e7a2",
-      "title": "Prerolled",
-      "description": "Make crazy money selling silly dice in your cozy shop!!",
-      "store": "itch.io",
-      "originalPrice": 11.99,
-      "salePrice": 10.19,
-      "discountPercent": 15,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://red-sauce.itch.io/prerolled",
-      "endDate": "2026-12-02",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-27T19:14:45.223Z",
       "currency": "USD"
