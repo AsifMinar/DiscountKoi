@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-11-30T22:59:23.720Z",
+  "updatedAt": "2026-12-02T13:40:51.455Z",
   "deals": [
+    {
+      "id": "bb3811eb1d10825f",
+      "title": "Giant Tiger weekly flyer · Dec 2–8",
+      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Giant Tiger",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "other",
+      "location": "sudbury",
+      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
+      "startDate": "2026-12-02",
+      "endDate": "2026-12-08",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-02T13:40:51.455Z"
+    },
     {
       "id": "ea1ca3638cbc6783",
       "title": "Shoppers Drug Mart weekly flyer · Nov 28 – Dec 4",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-02",
       "source": "flyer-links",
       "scrapedAt": "2026-11-26T19:20:42.275Z"
-    },
-    {
-      "id": "2dde3b6c97ba4fa1",
-      "title": "Giant Tiger weekly flyer · Nov 25 – Dec 1",
-      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Giant Tiger",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "other",
-      "location": "sudbury",
-      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
-      "startDate": "2026-11-25",
-      "endDate": "2026-12-01",
-      "source": "flyer-links",
-      "scrapedAt": "2026-11-25T19:39:48.996Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,121 @@
       "ongoing": true
     },
     {
+      "id": "f628daf481fbe40f",
+      "title": "Father's Day",
+      "description": "A psychological horror the first person.",
+      "store": "itch.io",
+      "originalPrice": 6.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://emika-games.itch.io/fathers-day",
+      "endDate": "2026-12-06",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-02T13:40:51.455Z",
+      "currency": "USD"
+    },
+    {
+      "id": "95fc2dfb8543f0b6",
+      "title": "Macbat 64",
+      "description": "Macbat 64 is a 3D Platformer and 4:3 loveletter to the late 90s.",
+      "store": "itch.io",
+      "originalPrice": 1.99,
+      "salePrice": 0.99,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://siactro.itch.io/macbat64",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-02T13:40:51.455Z",
+      "currency": "USD"
+    },
+    {
+      "id": "f05fd2e1cd68f6fc",
+      "title": "A YEAR OF SPRINGS",
+      "description": "three women, three stories, three springs.",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 2.49,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://npckc.itch.io/a-year-of-springs",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-02T13:40:51.455Z",
+      "currency": "USD"
+    },
+    {
+      "id": "3dbc2865d6302e09",
+      "title": "Belzebub - Advance",
+      "description": "ARPG with a twist! Play isometric or full 3D on real GBA hardware. Lots of loot, lore & fun!",
+      "store": "itch.io",
+      "originalPrice": 4.49,
+      "salePrice": 3.59,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://jonathanfrakesjunior.itch.io/belzebub-advance",
+      "endDate": "2026-12-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-02T13:40:51.455Z",
+      "currency": "USD"
+    },
+    {
+      "id": "5443aa98318f8cf0",
+      "title": "Trench Engr.",
+      "description": "Dig. Hold. Get blamed.",
+      "store": "itch.io",
+      "originalPrice": 24.99,
+      "salePrice": 19.99,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://turkraftgames.itch.io/trench-engr",
+      "endDate": "2026-12-15",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-02T13:40:51.455Z",
+      "currency": "USD"
+    },
+    {
+      "id": "2e51c4d6d6ed2ae7",
+      "title": "A Cold Comfort",
+      "description": "A short, dark yuri (kind of) visual novel about wolfgirls suffering in the snow.",
+      "store": "itch.io",
+      "originalPrice": 6.99,
+      "salePrice": 6.29,
+      "discountPercent": 10,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ebihime.itch.io/a-cold-comfort",
+      "endDate": "2026-12-03",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-02T13:40:51.455Z",
+      "currency": "USD"
+    },
+    {
       "id": "4f67c01d754efb79",
       "title": "WitchWay",
       "description": "A cute adventure full of puzzles!",
@@ -835,25 +950,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://gleeson.itch.io/witchway",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-30T22:59:23.720Z",
-      "currency": "USD"
-    },
-    {
-      "id": "cd9b8558d4e3ac3e",
-      "title": "Changeling",
-      "description": "An Urban Fantasy visual novel that explores romance within a dangerous paranormal community",
-      "store": "itch.io",
-      "originalPrice": 19.99,
-      "salePrice": 3.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://steamberry.itch.io/changeling",
       "endDate": "2026-12-02",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-30T22:59:23.720Z",
@@ -874,25 +970,6 @@
       "location": "ships-to-ontario",
       "url": "https://whoismuzzy.itch.io/tinylogic",
       "endDate": "2026-12-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-30T22:59:23.720Z",
-      "currency": "USD"
-    },
-    {
-      "id": "54a1d88d8dd9985e",
-      "title": "Hot Wax 🔥",
-      "description": "Arcade puzzler with falling candles 🕯️",
-      "store": "itch.io",
-      "originalPrice": 8,
-      "salePrice": 4.8,
-      "discountPercent": 40,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://punkcake.itch.io/hotwax",
-      "endDate": "2026-12-02",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-30T22:59:23.720Z",
       "currency": "USD"
@@ -1185,25 +1262,6 @@
       "currency": "USD"
     },
     {
-      "id": "e7b2b15ca54aab1a",
-      "title": "Pieces of me",
-      "description": "Thriller-Drama... \"What is love?\"",
-      "store": "itch.io",
-      "originalPrice": 8.99,
-      "salePrice": 0.89,
-      "discountPercent": 90,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://emika-games.itch.io/pieces-of-me",
-      "endDate": "2026-12-06",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
       "id": "c10e8097e72c5641",
       "title": "SuperTuxKart",
       "description": "A go kart racing game featuring Tux & Friends",
@@ -1243,26 +1301,6 @@
       "currency": "USD"
     },
     {
-      "id": "9e2478d272d51199",
-      "title": "Bunny Forest",
-      "description": "Calm game about bunnies",
-      "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 60,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://erytau.itch.io/bunny-forest",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
       "id": "53fc44931f0dfba4",
       "title": "Hamburger Hill",
       "description": "Lead your squad through a gory retro war. Nobody leaves in one piece.",
@@ -1296,25 +1334,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://shattered-pixel.itch.io/shattered-pixel-dungeon",
-      "endDate": "2026-12-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a2a37e06f2a9e9a8",
-      "title": "Super Hexagon",
-      "description": "A minimal action game by Terry Cavanagh, with music by Chipzel.",
-      "store": "itch.io",
-      "originalPrice": 2.99,
-      "salePrice": 1.49,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://terrycavanagh.itch.io/super-hexagon",
       "endDate": "2026-12-02",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-27T19:14:45.223Z",
@@ -1472,25 +1491,6 @@
       "endDate": "2026-12-03",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-24T20:25:34.279Z",
-      "currency": "USD"
-    },
-    {
-      "id": "2f809af0ce51b039",
-      "title": "Where Winter Crows Go",
-      "description": "Would you risk living together with a stranger in an isolated cabin to avoid the freezing cold?",
-      "store": "itch.io",
-      "originalPrice": 5,
-      "salePrice": 1.75,
-      "discountPercent": 65,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://prikarin.itch.io/where-winter-crows-go",
-      "endDate": "2026-12-01",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-22T17:28:32.514Z",
       "currency": "USD"
     },
     {
