@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-03T12:08:34.377Z",
+  "updatedAt": "2026-12-04T18:32:15.293Z",
   "deals": [
+    {
+      "id": "ea897d33d39949d3",
+      "title": "Best Buy weekly deals · Dec 4–10",
+      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Best Buy",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "electronics",
+      "location": "sudbury",
+      "url": "https://www.bestbuy.ca/en-ca/flyer",
+      "startDate": "2026-12-04",
+      "endDate": "2026-12-10",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-04T18:32:15.293Z"
+    },
     {
       "id": "314e2703e5321f8c",
       "title": "No Frills weekly flyer · Dec 3–9",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-04",
       "source": "flyer-links",
       "scrapedAt": "2026-11-28T17:52:59.379Z"
-    },
-    {
-      "id": "53f2f61cfe18ac89",
-      "title": "Best Buy weekly deals · Nov 27 – Dec 3",
-      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Best Buy",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "electronics",
-      "location": "sudbury",
-      "url": "https://www.bestbuy.ca/en-ca/flyer",
-      "startDate": "2026-11-27",
-      "endDate": "2026-12-03",
-      "source": "flyer-links",
-      "scrapedAt": "2026-11-27T19:14:45.223Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,280 @@
       "ongoing": true
     },
     {
+      "id": "2004f2eabbc4279e",
+      "title": "Blank Relish 2",
+      "description": "",
+      "store": "itch.io",
+      "originalPrice": 2,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://keyrif.itch.io/blankrelish2",
+      "endDate": "2026-12-25",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "7ab3bf69c90f1409",
+      "title": "TEDDY",
+      "description": "Throw a birthday party for a teddy bear. Don't look away when it grows up.",
+      "store": "itch.io",
+      "originalPrice": 2,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ji10-games.itch.io/teddy",
+      "endDate": "2026-12-15",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "7d6a50aa2cef9dd8",
+      "title": "The Last Delivery",
+      "description": "A simple night shift turns into a nightmare",
+      "store": "itch.io",
+      "originalPrice": 2,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://nilano.itch.io/the-last-delivery",
+      "endDate": "2027-01-01",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "8786c7d4ec4517f5",
+      "title": "Apartment №202",
+      "description": "Some doors should never be opened",
+      "store": "itch.io",
+      "originalPrice": 1.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://boxer-gaming.itch.io/apartment-202",
+      "endDate": "2026-12-10",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a1fd9b3704d8cd78",
+      "title": "Final Witness",
+      "description": "You found the truth. Can you survive? A PSX-style horror game.",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://hexnut-studios.itch.io/final-witness",
+      "endDate": "2026-12-06",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "ac7fad1c819747d1",
+      "title": "Bunny Hill Horror",
+      "description": "A Bizarro Horror Visual Novel Adventure",
+      "store": "itch.io",
+      "originalPrice": 3.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://krunchyfriedgames.itch.io/bunny-hill-horror",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "b435fb89016489b1",
+      "title": "Rulebound",
+      "description": "Watch the discs bounce. Follow the rules. Don't let them in.",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://garagemonke.itch.io/rulebound",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "32e9ebe90a6ae9cc",
+      "title": "The Hollowed Patient",
+      "description": "空洞の病者 [Kūdō no Yamai-mono]",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 0.99,
+      "discountPercent": 80,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://heianhorrorlabs.itch.io/the-hollowed-patient",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "3dc1ef175d1c2512",
+      "title": "April 24th",
+      "description": "Psychological horror",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 0.99,
+      "discountPercent": 80,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://emika-games.itch.io/april-24th",
+      "endDate": "2027-01-03",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "f513fadfdc9f9a85",
+      "title": "Family Secrets 1 : Empty Plate",
+      "description": "Short Horror Game",
+      "store": "itch.io",
+      "originalPrice": 4,
+      "salePrice": 2,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
+      "endDate": "2026-12-10",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "f85c6251579d3c94",
+      "title": "OUTBREAK BREAKER",
+      "description": "Hold the breached lab against endless infected — a 3D quarter-view action survival with build-your-own upgrades.",
+      "store": "itch.io",
+      "originalPrice": 3.99,
+      "salePrice": 2.79,
+      "discountPercent": 30,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://hallangmallang.itch.io/outbreak-breaker",
+      "endDate": "2027-01-03",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "3fd1e62bfd83a249",
+      "title": "Ghosts'n Demons",
+      "description": "Side-scrolling platforming game",
+      "store": "itch.io",
+      "originalPrice": 0,
+      "salePrice": 0,
+      "discountPercent": 25,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://bonusjz.itch.io/ghostsn-demons",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "aa840d6bf993e895",
+      "title": "Theropods",
+      "description": "Face dinosaurs, solve puzzles and travel back to the time of ginormous lizards and pixelated adventure games.",
+      "store": "itch.io",
+      "originalPrice": 17.49,
+      "salePrice": 13.99,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://dionous.itch.io/theropods",
+      "endDate": "2026-12-10",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "3bc70296fa43fbc2",
+      "title": "Along the Edge",
+      "description": "An interactive graphic novel.",
+      "store": "itch.io",
+      "originalPrice": 13.99,
+      "salePrice": 11.89,
+      "discountPercent": 15,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://nova-box.itch.io/alongtheedge",
+      "endDate": "2026-12-06",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
       "id": "34ba05870bded6b6",
       "title": "MOLOKAUST",
       "description": "",
@@ -976,102 +1250,7 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://hexnut-studios.itch.io/lord-of-chaos",
-      "endDate": "2026-12-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "56753ab7ed27666b",
-      "title": "Full Throttle Remastered",
-      "description": "The classic adventure game featuring a tale of Motorcycles, Mayhem and Murder.",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 2.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://doublefine.itch.io/full-throttle-remastered",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "7cd099a5aa185397",
-      "title": "REDO!",
-      "description": "Dark Sci-fi Metroidvania",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 1.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://redo99.itch.io/redo",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "81bf3e957bbc66c0",
-      "title": "Broken Age",
-      "description": "Broken Age is a family friendly, hand-animated, puzzle-filled adventure game",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 2.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://doublefine.itch.io/broken-age",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a3d5f4490a746e7f",
-      "title": "Day of the Tentacle Remastered",
-      "description": "Dr. Fred’s mutated purple tentacle is about to take over the world, and only you can stop him!",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 2.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://doublefine.itch.io/day-of-the-tentacle-remastered",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "b5187d60f8f2cfa9",
-      "title": "CALLUS",
-      "description": "A short psychological horror game",
-      "store": "itch.io",
-      "originalPrice": 4.99,
-      "salePrice": 0.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://emika-games.itch.io/callus",
-      "endDate": "2026-12-05",
+      "endDate": "2026-12-07",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-03T12:08:34.377Z",
       "currency": "USD"
@@ -1096,25 +1275,6 @@
       "currency": "USD"
     },
     {
-      "id": "0fe991002dfde826",
-      "title": "Saltsea Chronicles",
-      "description": "It begins with a kidnapped captain. Where it leads next? That’s up to you…",
-      "store": "itch.io",
-      "originalPrice": 24.99,
-      "salePrice": 9.99,
-      "discountPercent": 60,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://gutefabrik.itch.io/saltsea-chronicles",
-      "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
       "id": "cc3faeaf29a258d0",
       "title": "BROK the InvestiGator",
       "description": "One croc. Lots of trouble...!",
@@ -1129,26 +1289,6 @@
       "location": "ships-to-ontario",
       "url": "https://cowcat.itch.io/brok",
       "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "5dde1c025fe2caca",
-      "title": "SYNTAXIA",
-      "description": "A cozy horror game about bending reality.",
-      "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 50,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://spelkollektivet.itch.io/syntaxia",
-      "endDate": "2026-12-03",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-03T12:08:34.377Z",
       "currency": "USD"
@@ -1211,25 +1351,6 @@
       "currency": "USD"
     },
     {
-      "id": "c37c9b69fa827e1b",
-      "title": "Froguelike",
-      "description": "Eat bugs, level up, unlock frogs, tongues, and items to become the most powerful frog in the pond!",
-      "store": "itch.io",
-      "originalPrice": 2.99,
-      "salePrice": 1.49,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://spelkollektivet.itch.io/froguelike",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
       "id": "dc0572fb8e84c4ac",
       "title": "One More Route",
       "description": "OpenTTD and TransportFever inspired transport tycoon simulator / manager.",
@@ -1287,25 +1408,6 @@
       "currency": "USD"
     },
     {
-      "id": "de0b72f2f49d9986",
-      "title": "Mesmalie",
-      "description": "An occult narrative adventure game",
-      "store": "itch.io",
-      "originalPrice": 8.99,
-      "salePrice": 7.19,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://orbitaldot.itch.io/mesmalie",
-      "endDate": "2026-12-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
       "id": "5443aa98318f8cf0",
       "title": "Trench Engr.",
       "description": "Dig. Hold. Get blamed.",
@@ -1325,82 +1427,6 @@
       "currency": "USD"
     },
     {
-      "id": "2e51c4d6d6ed2ae7",
-      "title": "A Cold Comfort",
-      "description": "A short, dark yuri (kind of) visual novel about wolfgirls suffering in the snow.",
-      "store": "itch.io",
-      "originalPrice": 6.99,
-      "salePrice": 6.29,
-      "discountPercent": 10,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://ebihime.itch.io/a-cold-comfort",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-02T13:40:51.455Z",
-      "currency": "USD"
-    },
-    {
-      "id": "31f00c676b6540de",
-      "title": "Tiny Logic",
-      "description": "Build a computer from transistors up, then make it run DOOM.",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 4.99,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://whoismuzzy.itch.io/tinylogic",
-      "endDate": "2026-12-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-30T22:59:23.720Z",
-      "currency": "USD"
-    },
-    {
-      "id": "2c6c39142baea5c5",
-      "title": "Psychonauts",
-      "description": "A Psychic Odyssey Through the Minds of Misfits, Monsters, and Madmen.",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 1.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://doublefine.itch.io/psychonauts",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-28T17:52:59.379Z",
-      "currency": "USD"
-    },
-    {
-      "id": "f8ab9bfca9bd0d83",
-      "title": "Brütal Legend",
-      "description": "Brütal Legend is an action-adventure that marries visceral action combat with open-world freedom.",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 2.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://doublefine.itch.io/brutal-legend",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-28T17:52:59.379Z",
-      "currency": "USD"
-    },
-    {
       "id": "24e6b62a11b1b88e",
       "title": "Kick The Piñata!",
       "description": "Grab your trusty bat and smash piñatas in this colorful and completely normal incremental game",
@@ -1417,25 +1443,6 @@
       "endDate": "2026-12-10",
       "source": "itch-io-sales",
       "scrapedAt": "2026-11-27T19:14:45.223Z",
-      "currency": "USD"
-    },
-    {
-      "id": "f20cd19afd9bae2b",
-      "title": "Grim Fandango Remastered",
-      "description": "Meet Manny Calavera, travel agent at the Department of Death.",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 2.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://doublefine.itch.io/grim-fandango-remastered",
-      "endDate": "2026-12-03",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-11-24T20:25:34.279Z",
       "currency": "USD"
     }
   ]
