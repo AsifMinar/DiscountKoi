@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T18:31:08.861Z",
+  "updatedAt": "2026-12-06T18:23:02.099Z",
   "deals": [
     {
       "id": "d5668b79e9040426",
@@ -822,6 +822,123 @@
       "ongoing": true
     },
     {
+      "id": "0de5a9114540ce85",
+      "title": "Phobolis - Alpha Test",
+      "description": "An early glimpse into a strange place",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://enkida-iva.itch.io/phobolis",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-06T18:23:02.099Z",
+      "currency": "USD"
+    },
+    {
+      "id": "63d78b9096580dfd",
+      "title": "Very Realistic Game Dev Simulator",
+      "description": "I’d better start working on the game. I’ve run out of cigarettes again.",
+      "store": "itch.io",
+      "originalPrice": 1.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://worsteventgames.itch.io/very-realistic-game-dev-simulator",
+      "endDate": "2026-12-25",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-06T18:23:02.099Z",
+      "currency": "USD"
+    },
+    {
+      "id": "b910dbe28dd36359",
+      "title": "Cherophobia",
+      "description": "You find yourself stranded in a forest after your car breaks down.",
+      "store": "itch.io",
+      "originalPrice": 1.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://worsteventgames.itch.io/cherophobia",
+      "endDate": "2026-12-25",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-06T18:23:02.099Z",
+      "currency": "USD"
+    },
+    {
+      "id": "46ba9e2c7ab1d462",
+      "title": "Lonely Christmas",
+      "description": "Christmas Horror",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 0.39,
+      "discountPercent": 92,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://askgames.itch.io/lonely-christmas",
+      "endDate": "2026-12-09",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-06T18:23:02.099Z",
+      "currency": "USD"
+    },
+    {
+      "id": "b5187d60f8f2cfa9",
+      "title": "CALLUS",
+      "description": "A short psychological horror game",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 0.99,
+      "discountPercent": 80,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://emika-games.itch.io/callus",
+      "endDate": "2027-01-02",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-06T18:23:02.099Z",
+      "currency": "USD"
+    },
+    {
+      "id": "8fd7a12de4f5528f",
+      "title": "Pixel Fireplace",
+      "description": "Type commands, roast marshmallows, throw logs onto a crackling fire. Enjoy",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 1.99,
+      "discountPercent": 60,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://hammertail.itch.io/pixel-fireplace",
+      "endDate": "2026-12-18",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-06T18:23:02.099Z",
+      "currency": "USD"
+    },
+    {
       "id": "28d7ee312aeec05f",
       "title": "Smiling Terror",
       "description": "90's Style Retro Survival Horror",
@@ -837,44 +954,6 @@
       "location": "ships-to-ontario",
       "url": "https://poisonicestudios.itch.io/smiling-terror",
       "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
-      "id": "890b43c0bbb91ae0",
-      "title": "Sokobond",
-      "description": "Logical. Minimalist. Beautiful.",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 4.49,
-      "discountPercent": 70,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://draknek.itch.io/sokobond",
-      "endDate": "2027-01-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a3c6492c163225d7",
-      "title": "Cosmic Express",
-      "description": "A puzzle game about planning the train route for the world's most awkward space colony",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 4.49,
-      "discountPercent": 70,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://draknek.itch.io/cosmic-express",
-      "endDate": "2027-01-04",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-05T18:31:08.861Z",
       "currency": "USD"
@@ -956,44 +1035,6 @@
       "currency": "USD"
     },
     {
-      "id": "40ed3bf30c5f80aa",
-      "title": "Kinstead",
-      "description": "Medieval colony builder: raise a village, research, trade and fight across a living world.",
-      "store": "itch.io",
-      "originalPrice": 2,
-      "salePrice": 1.4,
-      "discountPercent": 30,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://alindamian98.itch.io/kinstead",
-      "endDate": "2026-12-09",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
-      "id": "45fb4767c5bd3128",
-      "title": "Cecconoid (Amiga)",
-      "description": "Pixel-tastic, retro-infused, twin-stick shooter.",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 7.99,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://thalamusdigital.itch.io/cecconoid-amiga",
-      "endDate": "2026-12-09",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
       "id": "2004f2eabbc4279e",
       "title": "Blank Relish 2",
       "description": "",
@@ -1014,26 +1055,6 @@
       "currency": "USD"
     },
     {
-      "id": "7ab3bf69c90f1409",
-      "title": "TEDDY",
-      "description": "Throw a birthday party for a teddy bear. Don't look away when it grows up.",
-      "store": "itch.io",
-      "originalPrice": 2,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://ji10-games.itch.io/teddy",
-      "endDate": "2026-12-15",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-04T18:32:15.293Z",
-      "currency": "USD"
-    },
-    {
       "id": "7d6a50aa2cef9dd8",
       "title": "The Last Delivery",
       "description": "A simple night shift turns into a nightmare",
@@ -1049,26 +1070,6 @@
       "location": "ships-to-ontario",
       "url": "https://nilano.itch.io/the-last-delivery",
       "endDate": "2027-01-01",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-04T18:32:15.293Z",
-      "currency": "USD"
-    },
-    {
-      "id": "8786c7d4ec4517f5",
-      "title": "Apartment №202",
-      "description": "Some doors should never be opened",
-      "store": "itch.io",
-      "originalPrice": 1.99,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://boxer-gaming.itch.io/apartment-202",
-      "endDate": "2026-12-10",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-04T18:32:15.293Z",
       "currency": "USD"
@@ -1166,6 +1167,25 @@
       "location": "ships-to-ontario",
       "url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
       "endDate": "2026-12-10",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-04T18:32:15.293Z",
+      "currency": "USD"
+    },
+    {
+      "id": "7ab3bf69c90f1409",
+      "title": "TEDDY",
+      "description": "Throw a birthday party for a teddy bear. Don't look away when it grows up.",
+      "store": "itch.io",
+      "originalPrice": 3,
+      "salePrice": 1.8,
+      "discountPercent": 40,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ji10-games.itch.io/teddy",
+      "endDate": "2026-12-15",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-04T18:32:15.293Z",
       "currency": "USD"
@@ -1286,26 +1306,6 @@
       "location": "ships-to-ontario",
       "url": "https://boxer-gaming.itch.io/lost-in-transit",
       "endDate": "2026-12-10",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "b297b8c936b26d1e",
-      "title": "Hit The Bullseye",
-      "description": "Five rounds Five darts. Achieve the target or die trying.",
-      "store": "itch.io",
-      "originalPrice": 1.5,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://rinschneider.itch.io/hit-the-bullseye",
-      "endDate": "2026-12-20",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-03T12:08:34.377Z",
       "currency": "USD"
