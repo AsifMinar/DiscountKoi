@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T18:23:02.099Z",
+  "updatedAt": "2026-12-07T23:27:04.226Z",
   "deals": [
     {
       "id": "d5668b79e9040426",
@@ -822,6 +822,124 @@
       "ongoing": true
     },
     {
+      "id": "12cc301e961d1a98",
+      "title": "B1t Machine",
+      "description": "",
+      "store": "itch.io",
+      "originalPrice": 2,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://madcoder1.itch.io/b1tmachine",
+      "endDate": "2026-12-20",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-07T23:27:04.226Z",
+      "currency": "USD"
+    },
+    {
+      "id": "1dca55663604afce",
+      "title": "In The Kingdom",
+      "description": "In the ancient walls of a forgotten kingdom, a most poisonous and evil force reigns over all",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://enkida-iva.itch.io/in-the-kingdom",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-07T23:27:04.226Z",
+      "currency": "USD"
+    },
+    {
+      "id": "fddf10f9ea0e6739",
+      "title": "REQUIEM",
+      "description": "A night at the Opera",
+      "store": "itch.io",
+      "originalPrice": 3,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://enkida-iva.itch.io/requiem",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-07T23:27:04.226Z",
+      "currency": "USD"
+    },
+    {
+      "id": "e8eaedff8f2e555d",
+      "title": "Galaxy Princess Zorana",
+      "description": "Rule the stars or die trying!",
+      "store": "itch.io",
+      "originalPrice": 25,
+      "salePrice": 18.75,
+      "discountPercent": 25,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://hanakogames.itch.io/galaxy-princess-zorana",
+      "endDate": "2026-12-17",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-07T23:27:04.226Z",
+      "currency": "USD"
+    },
+    {
+      "id": "31f00c676b6540de",
+      "title": "Tiny Logic",
+      "description": "Build a computer from transistors up, then make it run DOOM.",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 7.99,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://whoismuzzy.itch.io/tinylogic",
+      "endDate": "2026-12-08",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-07T23:27:04.226Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a4e7fbe089cab362",
+      "title": "Primordium",
+      "description": "Evolution sandbox: grow from a single cell to a tribe, part by part. Free demos + Early Access.",
+      "store": "itch.io",
+      "originalPrice": 0,
+      "salePrice": 0,
+      "discountPercent": 10,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://akinjigames.itch.io/primordium",
+      "endDate": "2026-12-13",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-07T23:27:04.226Z",
+      "currency": "USD"
+    },
+    {
       "id": "0de5a9114540ce85",
       "title": "Phobolis - Alpha Test",
       "description": "An early glimpse into a strange place",
@@ -997,25 +1115,6 @@
       "currency": "USD"
     },
     {
-      "id": "9e4f9f5e6f6136ab",
-      "title": "Yuha's Nightmares. Episode One: Catastrophe",
-      "description": "a game made from real dreams",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 5.49,
-      "discountPercent": 45,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://supr.itch.io/yuhas-nightmares",
-      "endDate": "2026-12-16",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
       "id": "890c35ffa0084db8",
       "title": "The Noise Inside",
       "description": "Take your pills, but tonight, there are no left.",
@@ -1095,26 +1194,6 @@
       "currency": "USD"
     },
     {
-      "id": "ac7fad1c819747d1",
-      "title": "Bunny Hill Horror",
-      "description": "A Bizarro Horror Visual Novel Adventure",
-      "store": "itch.io",
-      "originalPrice": 3.99,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://krunchyfriedgames.itch.io/bunny-hill-horror",
-      "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-04T18:32:15.293Z",
-      "currency": "USD"
-    },
-    {
       "id": "32e9ebe90a6ae9cc",
       "title": "The Hollowed Patient",
       "description": "空洞の病者 [Kūdō no Yamai-mono]",
@@ -1129,25 +1208,6 @@
       "location": "ships-to-ontario",
       "url": "https://heianhorrorlabs.itch.io/the-hollowed-patient",
       "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-04T18:32:15.293Z",
-      "currency": "USD"
-    },
-    {
-      "id": "3dc1ef175d1c2512",
-      "title": "April 24th",
-      "description": "Psychological horror",
-      "store": "itch.io",
-      "originalPrice": 4.99,
-      "salePrice": 0.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://emika-games.itch.io/april-24th",
-      "endDate": "2027-01-03",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-04T18:32:15.293Z",
       "currency": "USD"
