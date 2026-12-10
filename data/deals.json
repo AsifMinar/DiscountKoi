@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-08T21:38:29.285Z",
+  "updatedAt": "2026-12-10T00:26:58.682Z",
   "deals": [
+    {
+      "id": "fd0e2445e398a3ac",
+      "title": "Giant Tiger weekly flyer · Dec 9–15",
+      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Giant Tiger",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "other",
+      "location": "sudbury",
+      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
+      "startDate": "2026-12-09",
+      "endDate": "2026-12-15",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-10T00:26:58.682Z"
+    },
     {
       "id": "d5668b79e9040426",
       "title": "Shoppers Drug Mart weekly flyer · Dec 5–11",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-09",
       "source": "flyer-links",
       "scrapedAt": "2026-12-03T12:08:34.377Z"
-    },
-    {
-      "id": "bb3811eb1d10825f",
-      "title": "Giant Tiger weekly flyer · Dec 2–8",
-      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Giant Tiger",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "other",
-      "location": "sudbury",
-      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
-      "startDate": "2026-12-02",
-      "endDate": "2026-12-08",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-02T13:40:51.455Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,82 @@
       "ongoing": true
     },
     {
+      "id": "2ec2686f27345643",
+      "title": "My teacher",
+      "description": "Who could it mean that evening extra classes with a teacher would lead to something more?",
+      "store": "itch.io",
+      "originalPrice": 2.99,
+      "salePrice": 0.89,
+      "discountPercent": 70,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://w3stgta.itch.io/my-teacher",
+      "endDate": "2027-01-08",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-10T00:26:58.682Z",
+      "currency": "USD"
+    },
+    {
+      "id": "62809a69232f5cce",
+      "title": "Dawnfolk - Exclusive Itch.io Edition",
+      "description": "Charmingly dark and puzzly survival building game.",
+      "store": "itch.io",
+      "originalPrice": 15.99,
+      "salePrice": 7.99,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://darenn.itch.io/dawnfolk",
+      "endDate": "2026-12-30",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-10T00:26:58.682Z",
+      "currency": "USD"
+    },
+    {
+      "id": "89c65aade1652fdf",
+      "title": "The Librarian",
+      "description": "Something is wrong in the Library!",
+      "store": "itch.io",
+      "originalPrice": 3.99,
+      "salePrice": 2.59,
+      "discountPercent": 35,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://octavinavarro.itch.io/the-librarian",
+      "endDate": "2026-12-14",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-10T00:26:58.682Z",
+      "currency": "USD"
+    },
+    {
+      "id": "1e0b3c5236b22089",
+      "title": "BROK: The Brawl Bar",
+      "description": "A wild party beat' em up with crazy challenges!",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 6.69,
+      "discountPercent": 33,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://cowcat.itch.io/brok-the-brawl-bar",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-10T00:26:58.682Z",
+      "currency": "USD"
+    },
+    {
       "id": "8786c7d4ec4517f5",
       "title": "Apartment №202",
       "description": "Some doors should never be opened",
@@ -1039,82 +1115,6 @@
       "currency": "USD"
     },
     {
-      "id": "46ba9e2c7ab1d462",
-      "title": "Lonely Christmas",
-      "description": "Christmas Horror",
-      "store": "itch.io",
-      "originalPrice": 4.99,
-      "salePrice": 0.39,
-      "discountPercent": 92,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://askgames.itch.io/lonely-christmas",
-      "endDate": "2026-12-09",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-06T18:23:02.099Z",
-      "currency": "USD"
-    },
-    {
-      "id": "b5187d60f8f2cfa9",
-      "title": "CALLUS",
-      "description": "A short psychological horror game",
-      "store": "itch.io",
-      "originalPrice": 4.99,
-      "salePrice": 0.99,
-      "discountPercent": 80,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://emika-games.itch.io/callus",
-      "endDate": "2027-01-02",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-06T18:23:02.099Z",
-      "currency": "USD"
-    },
-    {
-      "id": "8fd7a12de4f5528f",
-      "title": "Pixel Fireplace",
-      "description": "Type commands, roast marshmallows, throw logs onto a crackling fire. Enjoy",
-      "store": "itch.io",
-      "originalPrice": 4.99,
-      "salePrice": 1.99,
-      "discountPercent": 60,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://hammertail.itch.io/pixel-fireplace",
-      "endDate": "2026-12-18",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-06T18:23:02.099Z",
-      "currency": "USD"
-    },
-    {
-      "id": "b690247a69f2c3cc",
-      "title": "A Monster's Expedition",
-      "description": "(Through Puzzling Exhibitions)",
-      "store": "itch.io",
-      "originalPrice": 19.99,
-      "salePrice": 5.99,
-      "discountPercent": 70,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://draknek.itch.io/a-monsters-expedition",
-      "endDate": "2027-01-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
       "id": "3381a2ac36d005ab",
       "title": "Newfound Courage",
       "description": "A story-driven game about a gay hero who falls in love with his best friend while the world unravels around them.",
@@ -1206,25 +1206,6 @@
       "location": "ships-to-ontario",
       "url": "https://badcat-games.itch.io/family-secrets-1-empty-plate",
       "endDate": "2026-12-10",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-04T18:32:15.293Z",
-      "currency": "USD"
-    },
-    {
-      "id": "7ab3bf69c90f1409",
-      "title": "TEDDY",
-      "description": "Throw a birthday party for a teddy bear. Don't look away when it grows up.",
-      "store": "itch.io",
-      "originalPrice": 3,
-      "salePrice": 1.8,
-      "discountPercent": 40,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://ji10-games.itch.io/teddy",
-      "endDate": "2026-12-15",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-04T18:32:15.293Z",
       "currency": "USD"
@@ -1384,25 +1365,6 @@
       "location": "ships-to-ontario",
       "url": "https://cowcat.itch.io/brok",
       "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "84af7784aacab01d",
-      "title": "Spare Parts: Episode 2",
-      "description": "\"Release Yourself from Flame\"",
-      "store": "itch.io",
-      "originalPrice": 5,
-      "salePrice": 2.5,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://sopy.itch.io/spare-parts-episode-2",
-      "endDate": "2026-12-16",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-03T12:08:34.377Z",
       "currency": "USD"
