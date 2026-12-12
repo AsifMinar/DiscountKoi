@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-11T02:57:32.224Z",
+  "updatedAt": "2026-12-12T02:57:39.748Z",
   "deals": [
+    {
+      "id": "9e11c7bbf8ab3caa",
+      "title": "Best Buy weekly deals · Dec 11–17",
+      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Best Buy",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "electronics",
+      "location": "sudbury",
+      "url": "https://www.bestbuy.ca/en-ca/flyer",
+      "startDate": "2026-12-11",
+      "endDate": "2026-12-17",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-12T02:57:39.748Z"
+    },
     {
       "id": "1178bcebf13a41a3",
       "title": "Food Basics weekly flyer · Dec 10–16",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-11",
       "source": "flyer-links",
       "scrapedAt": "2026-12-05T18:31:08.861Z"
-    },
-    {
-      "id": "ea897d33d39949d3",
-      "title": "Best Buy weekly deals · Dec 4–10",
-      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Best Buy",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "electronics",
-      "location": "sudbury",
-      "url": "https://www.bestbuy.ca/en-ca/flyer",
-      "startDate": "2026-12-04",
-      "endDate": "2026-12-10",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-04T18:32:15.293Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,141 @@
       "ongoing": true
     },
     {
+      "id": "62948f76959d3294",
+      "title": "Will Glow the Wisp",
+      "description": "Experience the first melee bullet hell platformer without platforms, but are you ready to face this challenge?",
+      "store": "itch.io",
+      "originalPrice": 2.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://parttimeindie.itch.io/will-glow-the-wisp",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
+      "id": "84947891024b19fe",
+      "title": "Night Clerk",
+      "description": "You're hired.",
+      "store": "itch.io",
+      "originalPrice": 2,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://grantrimi.itch.io/night-clerk",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
+      "id": "84af7784aacab01d",
+      "title": "Spare Parts: Episode 2",
+      "description": "\"Release Yourself from Flame\"",
+      "store": "itch.io",
+      "originalPrice": 5,
+      "salePrice": 2.5,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://sopy.itch.io/spare-parts-episode-2",
+      "endDate": "2026-12-16",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a1f3067bdc7d388f",
+      "title": "Sealed Fortress",
+      "description": "A dungeon-crawling, turn-based RPG",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 7.49,
+      "discountPercent": 25,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://minasheep.itch.io/sealed-fortress",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a201ab9c01c2e0ef",
+      "title": "The Retrospection Of Tomorrow",
+      "description": "Save cute boys use the power of time travel!",
+      "store": "itch.io",
+      "originalPrice": 14.99,
+      "salePrice": 11.99,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://cherishfr999.itch.io/the-retrospection-of-tomorrow",
+      "endDate": "2026-12-25",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
+      "id": "d2a9dd5f59f46290",
+      "title": "Merry Crisis Visual Novel",
+      "description": "An intimate, character-driven romance visual novel about love, loss, and belonging.",
+      "store": "itch.io",
+      "originalPrice": 11.99,
+      "salePrice": 9.59,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://monsoon-games.itch.io/merry-crisis-vn",
+      "endDate": "2026-12-23",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
+      "id": "b01f762c840c8cda",
+      "title": "AMEN: The Quiet Exodus",
+      "description": "The womb was cursed. The child was hollow. She carries a soul that isn't hers. In a world where God no longer watches",
+      "store": "itch.io",
+      "originalPrice": 11.99,
+      "salePrice": 10.79,
+      "discountPercent": 10,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://snezochek.itch.io/amen-the-quiet-exodus",
+      "endDate": "2026-12-15",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-12T02:57:39.748Z",
+      "currency": "USD"
+    },
+    {
       "id": "11302f6cdcea349b",
       "title": "NIGHTBELL",
       "description": "Nightbell is a first-person Christmas Eve horror.",
@@ -862,26 +997,6 @@
       "currency": "USD"
     },
     {
-      "id": "7d6a50aa2cef9dd8",
-      "title": "The Last Delivery",
-      "description": "A simple night shift turns into a nightmare",
-      "store": "itch.io",
-      "originalPrice": 2,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://nilano.itch.io/the-last-delivery",
-      "endDate": "2027-01-01",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-11T02:57:32.224Z",
-      "currency": "USD"
-    },
-    {
       "id": "46ba9e2c7ab1d462",
       "title": "Lonely Christmas",
       "description": "Christmas Horror",
@@ -896,44 +1011,6 @@
       "location": "ships-to-ontario",
       "url": "https://askgames.itch.io/lonely-christmas",
       "endDate": "2026-12-19",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-11T02:57:32.224Z",
-      "currency": "USD"
-    },
-    {
-      "id": "6ff80eba00b7c803",
-      "title": "Buddy Simulator 1984",
-      "description": "Create your own virtual best buddy and play games together!",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 1.49,
-      "discountPercent": 85,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://notasailorstudios.itch.io/buddy-simulator-1984",
-      "endDate": "2027-01-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-11T02:57:32.224Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a3c6492c163225d7",
-      "title": "Cosmic Express",
-      "description": "A puzzle game about planning the train route for the world's most awkward space colony",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 4.49,
-      "discountPercent": 70,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://draknek.itch.io/cosmic-express",
-      "endDate": "2027-01-04",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-11T02:57:32.224Z",
       "currency": "USD"
@@ -1034,25 +1111,6 @@
       "currency": "USD"
     },
     {
-      "id": "89c65aade1652fdf",
-      "title": "The Librarian",
-      "description": "Something is wrong in the Library!",
-      "store": "itch.io",
-      "originalPrice": 3.99,
-      "salePrice": 2.59,
-      "discountPercent": 35,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://octavinavarro.itch.io/the-librarian",
-      "endDate": "2026-12-14",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-10T00:26:58.682Z",
-      "currency": "USD"
-    },
-    {
       "id": "da7e0c5084733058",
       "title": "Gyossait Deluxe Edition",
       "description": "Gyossait for Windows plus additional content, All Of Our Friends are Dead, AuSable, and The Hunt",
@@ -1068,25 +1126,6 @@
       "location": "ships-to-ontario",
       "url": "https://enkida-iva.itch.io/gyossait-deluxe-edition",
       "endDate": "2027-01-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-08T21:38:29.285Z",
-      "currency": "USD"
-    },
-    {
-      "id": "db188195af84d184",
-      "title": "Midnight Scenes: The Highway",
-      "description": "Untold horrors in a dark, deserted road.",
-      "store": "itch.io",
-      "originalPrice": 3.99,
-      "salePrice": 2.99,
-      "discountPercent": 25,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://octavinavarro.itch.io/midnight-scenes-the-highway",
-      "endDate": "2026-12-14",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-08T21:38:29.285Z",
       "currency": "USD"
@@ -1127,26 +1166,6 @@
       "location": "ships-to-ontario",
       "url": "https://enkida-iva.itch.io/requiem",
       "endDate": "2027-01-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-07T23:27:04.226Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a4e7fbe089cab362",
-      "title": "Primordium",
-      "description": "Evolution sandbox: grow from a single cell to a tribe, part by part. Free demos + Early Access.",
-      "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 50,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://akinjigames.itch.io/primordium",
-      "endDate": "2026-12-13",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-07T23:27:04.226Z",
       "currency": "USD"
@@ -1216,8 +1235,8 @@
       "description": "Take your pills, but tonight, there are no left.",
       "store": "itch.io",
       "originalPrice": 1.49,
-      "salePrice": 0.89,
-      "discountPercent": 40,
+      "salePrice": 0.96,
+      "discountPercent": 36,
       "dealType": [
         "online"
       ],
