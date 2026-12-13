@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-12T02:57:39.748Z",
+  "updatedAt": "2026-12-13T01:39:53.861Z",
   "deals": [
+    {
+      "id": "f4c1005401727ea0",
+      "title": "Shoppers Drug Mart weekly flyer · Dec 12–18",
+      "description": "This week's Shoppers Drug Mart weekly flyer. Open it on Shoppers Drug Mart's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Shoppers Drug Mart",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "health-beauty",
+      "location": "sudbury",
+      "url": "https://www.shoppersdrugmart.ca/flyer",
+      "startDate": "2026-12-12",
+      "endDate": "2026-12-18",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-13T01:39:53.861Z"
+    },
     {
       "id": "9e11c7bbf8ab3caa",
       "title": "Best Buy weekly deals · Dec 11–17",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-15",
       "source": "flyer-links",
       "scrapedAt": "2026-12-10T00:26:58.682Z"
-    },
-    {
-      "id": "d5668b79e9040426",
-      "title": "Shoppers Drug Mart weekly flyer · Dec 5–11",
-      "description": "This week's Shoppers Drug Mart weekly flyer. Open it on Shoppers Drug Mart's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Shoppers Drug Mart",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "health-beauty",
-      "location": "sudbury",
-      "url": "https://www.shoppersdrugmart.ca/flyer",
-      "startDate": "2026-12-05",
-      "endDate": "2026-12-11",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-05T18:31:08.861Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,66 @@
       "ongoing": true
     },
     {
+      "id": "0e174a88fd130ba6",
+      "title": "Midnight Ritual",
+      "description": "You can stop the hunger. But not for free.",
+      "store": "itch.io",
+      "originalPrice": 1.01,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://pugsgames.itch.io/midnight-ritual",
+      "endDate": "2027-01-08",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-13T01:39:53.861Z",
+      "currency": "USD"
+    },
+    {
+      "id": "63d78b9096580dfd",
+      "title": "Very Realistic Game Dev Simulator",
+      "description": "I’d better start working on the game. I’ve run out of cigarettes again.",
+      "store": "itch.io",
+      "originalPrice": 1.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://worsteventgames.itch.io/very-realistic-game-dev-simulator",
+      "endDate": "2026-12-25",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-13T01:39:53.861Z",
+      "currency": "USD"
+    },
+    {
+      "id": "7d6a50aa2cef9dd8",
+      "title": "The Last Delivery",
+      "description": "A simple night shift turns into a nightmare",
+      "store": "itch.io",
+      "originalPrice": 2,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://nilano.itch.io/the-last-delivery",
+      "endDate": "2027-01-01",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-13T01:39:53.861Z",
+      "currency": "USD"
+    },
+    {
       "id": "62948f76959d3294",
       "title": "Will Glow the Wisp",
       "description": "Experience the first melee bullet hell platformer without platforms, but are you ready to face this challenge?",
@@ -857,25 +917,6 @@
       "location": "ships-to-ontario",
       "url": "https://grantrimi.itch.io/night-clerk",
       "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-12T02:57:39.748Z",
-      "currency": "USD"
-    },
-    {
-      "id": "84af7784aacab01d",
-      "title": "Spare Parts: Episode 2",
-      "description": "\"Release Yourself from Flame\"",
-      "store": "itch.io",
-      "originalPrice": 5,
-      "salePrice": 2.5,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://sopy.itch.io/spare-parts-episode-2",
-      "endDate": "2026-12-16",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-12T02:57:39.748Z",
       "currency": "USD"
@@ -1230,25 +1271,6 @@
       "currency": "USD"
     },
     {
-      "id": "890c35ffa0084db8",
-      "title": "The Noise Inside",
-      "description": "Take your pills, but tonight, there are no left.",
-      "store": "itch.io",
-      "originalPrice": 1.49,
-      "salePrice": 0.96,
-      "discountPercent": 36,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://bubu07.itch.io/the-noise-inside",
-      "endDate": "2027-01-01",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-05T18:31:08.861Z",
-      "currency": "USD"
-    },
-    {
       "id": "a1fd9b3704d8cd78",
       "title": "Final Witness",
       "description": "You found the truth. Can you survive? A PSX-style horror game.",
@@ -1309,26 +1331,6 @@
       "currency": "USD"
     },
     {
-      "id": "3f0c9b71901d8056",
-      "title": "Family Manners",
-      "description": "It’s just another typical day in the wonderful life of the Evans, right?",
-      "store": "itch.io",
-      "originalPrice": 2.99,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://nney.itch.io/family-manners",
-      "endDate": "2026-12-11",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
       "id": "86f28aec9806d021",
       "title": "THE MIDNIGHT BUS",
       "description": "No way out - Psychological Horror",
@@ -1364,25 +1366,6 @@
       "location": "ships-to-ontario",
       "url": "https://hexnut-studios.itch.io/lord-of-chaos",
       "endDate": "2026-12-15",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-03T12:08:34.377Z",
-      "currency": "USD"
-    },
-    {
-      "id": "cc3faeaf29a258d0",
-      "title": "BROK the InvestiGator",
-      "description": "One croc. Lots of trouble...!",
-      "store": "itch.io",
-      "originalPrice": 19.99,
-      "salePrice": 7.99,
-      "discountPercent": 60,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://cowcat.itch.io/brok",
-      "endDate": "2026-12-31",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-03T12:08:34.377Z",
       "currency": "USD"
