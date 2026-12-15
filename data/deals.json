@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-14T01:27:31.351Z",
+  "updatedAt": "2026-12-15T12:30:38.651Z",
   "deals": [
     {
       "id": "f4c1005401727ea0",
@@ -822,11 +822,11 @@
       "ongoing": true
     },
     {
-      "id": "0e174a88fd130ba6",
-      "title": "Midnight Ritual",
-      "description": "You can stop the hunger. But not for free.",
+      "id": "0f1a89485922f86b",
+      "title": "It's Not Human",
+      "description": "VHS Horror Game",
       "store": "itch.io",
-      "originalPrice": 1.01,
+      "originalPrice": 2,
       "salePrice": 0,
       "discountPercent": 100,
       "dealType": [
@@ -835,18 +835,18 @@
       ],
       "category": "entertainment",
       "location": "ships-to-ontario",
-      "url": "https://pugsgames.itch.io/midnight-ritual",
-      "endDate": "2027-01-08",
+      "url": "https://deeplookgames.itch.io/its-not-human",
+      "endDate": "2026-12-17",
       "source": "itch-io-sales",
-      "scrapedAt": "2026-12-13T01:39:53.861Z",
+      "scrapedAt": "2026-12-15T12:30:38.651Z",
       "currency": "USD"
     },
     {
-      "id": "63d78b9096580dfd",
-      "title": "Very Realistic Game Dev Simulator",
-      "description": "I’d better start working on the game. I’ve run out of cigarettes again.",
+      "id": "6d12d7b6c7012f8f",
+      "title": "Don't Fix Her Pipes",
+      "description": "Based on real murders from the 1980s.",
       "store": "itch.io",
-      "originalPrice": 1.99,
+      "originalPrice": 2,
       "salePrice": 0,
       "discountPercent": 100,
       "dealType": [
@@ -855,10 +855,87 @@
       ],
       "category": "entertainment",
       "location": "ships-to-ontario",
-      "url": "https://worsteventgames.itch.io/very-realistic-game-dev-simulator",
-      "endDate": "2026-12-25",
+      "url": "https://deeplookgames.itch.io/dont-fix-her-pipes",
+      "endDate": "2026-12-17",
       "source": "itch-io-sales",
-      "scrapedAt": "2026-12-13T01:39:53.861Z",
+      "scrapedAt": "2026-12-15T12:30:38.651Z",
+      "currency": "USD"
+    },
+    {
+      "id": "6fc6938adf56b483",
+      "title": "Fix Her Pipes",
+      "description": "Escape from Pipe Granny",
+      "store": "itch.io",
+      "originalPrice": 3,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://deeplookgames.itch.io/fix-her-pipes",
+      "endDate": "2026-12-17",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-15T12:30:38.651Z",
+      "currency": "USD"
+    },
+    {
+      "id": "8fd7a12de4f5528f",
+      "title": "Pixel Fireplace",
+      "description": "Type commands, roast marshmallows, throw logs onto a crackling fire. Enjoy",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 1.99,
+      "discountPercent": 60,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://hammertail.itch.io/pixel-fireplace",
+      "endDate": "2026-12-17",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-15T12:30:38.651Z",
+      "currency": "USD"
+    },
+    {
+      "id": "cc3faeaf29a258d0",
+      "title": "BROK the InvestiGator",
+      "description": "One croc. Lots of trouble...!",
+      "store": "itch.io",
+      "originalPrice": 19.99,
+      "salePrice": 7.99,
+      "discountPercent": 60,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://cowcat.itch.io/brok",
+      "endDate": "2026-12-31",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-15T12:30:38.651Z",
+      "currency": "USD"
+    },
+    {
+      "id": "84af7784aacab01d",
+      "title": "Spare Parts: Episode 2",
+      "description": "\"Release Yourself from Flame\"",
+      "store": "itch.io",
+      "originalPrice": 5,
+      "salePrice": 2.5,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://sopy.itch.io/spare-parts-episode-2",
+      "endDate": "2026-12-16",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-15T12:30:38.651Z",
       "currency": "USD"
     },
     {
@@ -1057,44 +1134,6 @@
       "currency": "USD"
     },
     {
-      "id": "fb1f39968d8596f4",
-      "title": "Demonheart",
-      "description": "Dark fantasy romance, lots of dialog choices.",
-      "store": "itch.io",
-      "originalPrice": 19.99,
-      "salePrice": 5.99,
-      "discountPercent": 70,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://rollingcrown.itch.io/demonheart",
-      "endDate": "2026-12-24",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-11T02:57:32.224Z",
-      "currency": "USD"
-    },
-    {
-      "id": "966876fbfc7229d0",
-      "title": "Holiday Harry",
-      "description": "Evil on a shelf...",
-      "store": "itch.io",
-      "originalPrice": 7.99,
-      "salePrice": 3.59,
-      "discountPercent": 55,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://snowconesolid.itch.io/holiday-harry",
-      "endDate": "2026-12-17",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-11T02:57:32.224Z",
-      "currency": "USD"
-    },
-    {
       "id": "92a44b0350808320",
       "title": "Taguan",
       "description": "Don't Hide From The Truth",
@@ -1109,25 +1148,6 @@
       "location": "ships-to-ontario",
       "url": "https://murushii.itch.io/taguan",
       "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-11T02:57:32.224Z",
-      "currency": "USD"
-    },
-    {
-      "id": "e17cb6f51807b8b4",
-      "title": "Silent Still 3 Full Game",
-      "description": "The Final Sleep Paralysis Horror Experience",
-      "store": "itch.io",
-      "originalPrice": 5,
-      "salePrice": 4.25,
-      "discountPercent": 15,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://solitarystudios.itch.io/silent-still-3-full-game",
-      "endDate": "2026-12-18",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-11T02:57:32.224Z",
       "currency": "USD"
@@ -1212,25 +1232,6 @@
       "currency": "USD"
     },
     {
-      "id": "e8eaedff8f2e555d",
-      "title": "Galaxy Princess Zorana",
-      "description": "Rule the stars or die trying!",
-      "store": "itch.io",
-      "originalPrice": 25,
-      "salePrice": 18.75,
-      "discountPercent": 25,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://hanakogames.itch.io/galaxy-princess-zorana",
-      "endDate": "2026-12-17",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-07T23:27:04.226Z",
-      "currency": "USD"
-    },
-    {
       "id": "0de5a9114540ce85",
       "title": "Phobolis - Alpha Test",
       "description": "An early glimpse into a strange place",
@@ -1285,7 +1286,7 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://hexnut-studios.itch.io/final-witness",
-      "endDate": "2026-12-14",
+      "endDate": "2026-12-16",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-04T18:32:15.293Z",
       "currency": "USD"
@@ -1365,7 +1366,7 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://hexnut-studios.itch.io/lord-of-chaos",
-      "endDate": "2026-12-15",
+      "endDate": "2026-12-17",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-03T12:08:34.377Z",
       "currency": "USD"
@@ -1422,7 +1423,7 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://turkraftgames.itch.io/trench-engr",
-      "endDate": "2026-12-15",
+      "endDate": "2026-12-16",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-02T13:40:51.455Z",
       "currency": "USD"
