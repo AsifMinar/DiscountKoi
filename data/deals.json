@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-16T19:43:10.395Z",
+  "updatedAt": "2026-12-17T16:09:19.477Z",
   "deals": [
+    {
+      "id": "3391e561a8c34bc7",
+      "title": "No Frills weekly flyer · Dec 17–23",
+      "description": "This week's No Frills weekly flyer. Open it on No Frills' site and choose your Greater Sudbury store to see local prices.",
+      "store": "No Frills",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.nofrills.ca/en/deals/flyer",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-17T16:09:19.477Z"
+    },
+    {
+      "id": "44cc47cd42cf4ec2",
+      "title": "FreshCo weekly flyer · Dec 17–23",
+      "description": "This week's FreshCo weekly flyer. Open it on FreshCo's site and choose your Greater Sudbury store to see local prices.",
+      "store": "FreshCo",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.freshco.com/flyer",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-17T16:09:19.477Z"
+    },
+    {
+      "id": "6908fa6d3c6ce0ae",
+      "title": "Food Basics weekly flyer · Dec 17–23",
+      "description": "This week's Food Basics weekly flyer. Open it on Food Basics' site and choose your Greater Sudbury store to see local prices.",
+      "store": "Food Basics",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.foodbasics.ca/en/flyer",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-17T16:09:19.477Z"
+    },
+    {
+      "id": "75cc7ba6eb541d25",
+      "title": "Walmart weekly flyer · Dec 17–23",
+      "description": "This week's Walmart weekly flyer. Open it on Walmart's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Walmart",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "other",
+      "location": "sudbury",
+      "url": "https://www.walmart.ca/en/flyer",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-17T16:09:19.477Z"
+    },
+    {
+      "id": "b5e2ee44ea49e05b",
+      "title": "Canadian Tire weekly deals · Dec 17–23",
+      "description": "This week's Canadian Tire weekly deals. Open it on Canadian Tire's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Canadian Tire",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "home",
+      "location": "sudbury",
+      "url": "https://www.canadiantire.ca/en/promotions/hot-deals.html",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-17T16:09:19.477Z"
+    },
+    {
+      "id": "b6c32f44a1d610b4",
+      "title": "Metro weekly flyer · Dec 17–23",
+      "description": "This week's Metro weekly flyer. Open it on Metro's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Metro",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.metro.ca/en/flyer",
+      "startDate": "2026-12-17",
+      "endDate": "2026-12-23",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-17T16:09:19.477Z"
+    },
     {
       "id": "20b95aa8f78b8e60",
       "title": "Giant Tiger weekly flyer · Dec 16–22",
@@ -48,102 +144,6 @@
       "endDate": "2026-12-17",
       "source": "flyer-links",
       "scrapedAt": "2026-12-12T02:57:39.748Z"
-    },
-    {
-      "id": "1178bcebf13a41a3",
-      "title": "Food Basics weekly flyer · Dec 10–16",
-      "description": "This week's Food Basics weekly flyer. Open it on Food Basics' site and choose your Greater Sudbury store to see local prices.",
-      "store": "Food Basics",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.foodbasics.ca/en/flyer",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-11T02:57:32.224Z"
-    },
-    {
-      "id": "3742061ce5e706da",
-      "title": "Canadian Tire weekly deals · Dec 10–16",
-      "description": "This week's Canadian Tire weekly deals. Open it on Canadian Tire's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Canadian Tire",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "home",
-      "location": "sudbury",
-      "url": "https://www.canadiantire.ca/en/promotions/hot-deals.html",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-11T02:57:32.224Z"
-    },
-    {
-      "id": "376dd3e1b3845be5",
-      "title": "Walmart weekly flyer · Dec 10–16",
-      "description": "This week's Walmart weekly flyer. Open it on Walmart's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Walmart",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "other",
-      "location": "sudbury",
-      "url": "https://www.walmart.ca/en/flyer",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-11T02:57:32.224Z"
-    },
-    {
-      "id": "903b9934d68b9605",
-      "title": "No Frills weekly flyer · Dec 10–16",
-      "description": "This week's No Frills weekly flyer. Open it on No Frills' site and choose your Greater Sudbury store to see local prices.",
-      "store": "No Frills",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.nofrills.ca/en/deals/flyer",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-11T02:57:32.224Z"
-    },
-    {
-      "id": "953bb3b24d398f58",
-      "title": "FreshCo weekly flyer · Dec 10–16",
-      "description": "This week's FreshCo weekly flyer. Open it on FreshCo's site and choose your Greater Sudbury store to see local prices.",
-      "store": "FreshCo",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.freshco.com/flyer",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-11T02:57:32.224Z"
-    },
-    {
-      "id": "f25c1766e414b768",
-      "title": "Metro weekly flyer · Dec 10–16",
-      "description": "This week's Metro weekly flyer. Open it on Metro's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Metro",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.metro.ca/en/flyer",
-      "startDate": "2026-12-10",
-      "endDate": "2026-12-16",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-11T02:57:32.224Z"
     },
     {
       "id": "0091dd236e44ae70",
