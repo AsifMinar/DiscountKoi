@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-18T15:59:20.677Z",
+  "updatedAt": "2026-12-19T15:15:50.038Z",
   "deals": [
+    {
+      "id": "1fa3475b9b0b5178",
+      "title": "Shoppers Drug Mart weekly flyer · Dec 19–25",
+      "description": "This week's Shoppers Drug Mart weekly flyer. Open it on Shoppers Drug Mart's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Shoppers Drug Mart",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "health-beauty",
+      "location": "sudbury",
+      "url": "https://www.shoppersdrugmart.ca/flyer",
+      "startDate": "2026-12-19",
+      "endDate": "2026-12-25",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-19T15:15:50.038Z"
+    },
     {
       "id": "9d382ce2e926b53e",
       "title": "Best Buy weekly deals · Dec 18–24",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-22",
       "source": "flyer-links",
       "scrapedAt": "2026-12-16T19:43:10.395Z"
-    },
-    {
-      "id": "f4c1005401727ea0",
-      "title": "Shoppers Drug Mart weekly flyer · Dec 12–18",
-      "description": "This week's Shoppers Drug Mart weekly flyer. Open it on Shoppers Drug Mart's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Shoppers Drug Mart",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "health-beauty",
-      "location": "sudbury",
-      "url": "https://www.shoppersdrugmart.ca/flyer",
-      "startDate": "2026-12-12",
-      "endDate": "2026-12-18",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-13T01:39:53.861Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,102 @@
       "ongoing": true
     },
     {
+      "id": "9bee1e1574867107",
+      "title": "Fear Assessment",
+      "description": "Take an assessment for fear-based torture methods",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://alexander-wiseman.itch.io/fear-assessment",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-19T15:15:50.038Z",
+      "currency": "USD"
+    },
+    {
+      "id": "30b035a009680bb8",
+      "title": "CHORDOSIS",
+      "description": "Cosmic Horror About Alien Abductions",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 4.99,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://adamdubigames.itch.io/chordosis",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-19T15:15:50.038Z",
+      "currency": "USD"
+    },
+    {
+      "id": "e2d44fa5dd5df197",
+      "title": "A Short Hike",
+      "description": "a little exploration game about hiking up a mountain",
+      "store": "itch.io",
+      "originalPrice": 7.99,
+      "salePrice": 4.39,
+      "discountPercent": 45,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://adamgryu.itch.io/a-short-hike",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-19T15:15:50.038Z",
+      "currency": "USD"
+    },
+    {
+      "id": "cea8b0c1a5e0f730",
+      "title": "DEVIL'S LIMINAL",
+      "description": "A demon's pact, a final summer.",
+      "store": "itch.io",
+      "originalPrice": 13.99,
+      "salePrice": 9.79,
+      "discountPercent": 30,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://heptad.itch.io/devils-liminal",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-19T15:15:50.038Z",
+      "currency": "USD"
+    },
+    {
+      "id": "6b9718e905d945af",
+      "title": "Void Stranger",
+      "description": "Place your faith and embrace the Void.",
+      "store": "itch.io",
+      "originalPrice": 11.99,
+      "salePrice": 9.59,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://system-erasure.itch.io/void-stranger",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-19T15:15:50.038Z",
+      "currency": "USD"
+    },
+    {
       "id": "7b7fe198863d7dec",
       "title": "PAPERENTS",
       "description": "What's wrong with my parents?",
@@ -919,25 +1015,6 @@
       "currency": "USD"
     },
     {
-      "id": "2acdcd5371249db5",
-      "title": "The Manufacturer: Arms and Industry",
-      "description": "Build military equipment and watch how they change the world!",
-      "store": "itch.io",
-      "originalPrice": 5,
-      "salePrice": 2.5,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://camgwb.itch.io/the-manufacturer-arms-and-industry",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
       "id": "4a42e38e0ac8183d",
       "title": "A Date with Death - Beyond the Bet DLC",
       "description": "Five more days with your favorite Grim Reaper... a DLC for A Date with Death!",
@@ -990,63 +1067,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://shattered-pixel.itch.io/shattered-pixel-dungeon",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a2a37e06f2a9e9a8",
-      "title": "Super Hexagon",
-      "description": "A minimal action game by Terry Cavanagh, with music by Chipzel.",
-      "store": "itch.io",
-      "originalPrice": 2.99,
-      "salePrice": 1.49,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://terrycavanagh.itch.io/super-hexagon",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "b4ff9732c2871196",
-      "title": "Soulblaze",
-      "description": "a creature-collecting roguelite",
-      "store": "itch.io",
-      "originalPrice": 13.99,
-      "salePrice": 6.99,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://cosmic-mocca.itch.io/soulblaze",
-      "endDate": "2026-12-31",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "f5fab45092cc5e42",
-      "title": "Andromeda Six",
-      "description": "A sci-fi themed Visual Novel game.",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 7.49,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://wanderlust-games.itch.io/andromeda-six",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
@@ -1182,25 +1202,6 @@
       "location": "ships-to-ontario",
       "url": "https://nomnomnami.itch.io/her-tears-were-my-light",
       "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a6b1e1dc1dfb3654",
-      "title": "OBSCURA",
-      "description": "No one goes under the mountain without a reason.",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 11.24,
-      "discountPercent": 25,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://rottenraccoons.itch.io/obscura",
-      "endDate": "2027-01-04",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
       "currency": "USD"
