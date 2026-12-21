@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T15:28:53.049Z",
+  "updatedAt": "2026-12-21T19:36:40.897Z",
   "deals": [
     {
       "id": "1fa3475b9b0b5178",
@@ -822,23 +822,174 @@
       "ongoing": true
     },
     {
-      "id": "9bee1e1574867107",
-      "title": "Fear Assessment",
-      "description": "Take an assessment for fear-based torture methods",
+      "id": "b4dfffc44994dfb3",
+      "title": "Repurpose",
+      "description": "A LGBT+ dating sim where you try to find meaning and love after death.",
       "store": "itch.io",
-      "originalPrice": 1,
-      "salePrice": 0,
-      "discountPercent": 100,
+      "originalPrice": 10.99,
+      "salePrice": 1.09,
+      "discountPercent": 90,
       "dealType": [
-        "online",
-        "free"
+        "online"
       ],
       "category": "entertainment",
       "location": "ships-to-ontario",
-      "url": "https://alexander-wiseman.itch.io/fear-assessment",
+      "url": "https://residentrabbit.itch.io/repurpose",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "7b0e741b352520c9",
+      "title": "Batty Zabella",
+      "description": "A horror point-and-click game made with 30% nostalgia, and 70% sass.",
+      "store": "itch.io",
+      "originalPrice": 6.66,
+      "salePrice": 1.33,
+      "discountPercent": 80,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://icecoldblood.itch.io/batty-zabella",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
-      "scrapedAt": "2026-12-19T15:15:50.038Z",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "96eb7b276e669943",
+      "title": "OneShot",
+      "description": "A surreal puzzle adventure game with unique mechanics / capabilities.",
+      "store": "itch.io",
+      "originalPrice": 10,
+      "salePrice": 4,
+      "discountPercent": 60,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://futurecatgames.itch.io/oneshot",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "20e2ac54505014a9",
+      "title": "Anthology of the Killer",
+      "description": "History is a nightmare - - and loving it!!!",
+      "store": "itch.io",
+      "originalPrice": 6,
+      "salePrice": 3,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://thecatamites.itch.io/anthology-of-the-killer",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "31f00c676b6540de",
+      "title": "Tiny Logic",
+      "description": "Build a computer from transistors up, then make it run DOOM.",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 4.99,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://whoismuzzy.itch.io/tinylogic",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "c8f805bd9b157efb",
+      "title": "Hylics",
+      "description": "Approach our homunculus.",
+      "store": "itch.io",
+      "originalPrice": 3,
+      "salePrice": 1.5,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://mason-lindroth.itch.io/hylics",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "f5fab45092cc5e42",
+      "title": "Andromeda Six",
+      "description": "A sci-fi themed Visual Novel game.",
+      "store": "itch.io",
+      "originalPrice": 14.99,
+      "salePrice": 7.49,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://wanderlust-games.itch.io/andromeda-six",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "ff4c41f5034889cf",
+      "title": "Baba Is You",
+      "description": "A puzzle game where you change the rules. Also award-winning!",
+      "store": "itch.io",
+      "originalPrice": 14.99,
+      "salePrice": 10.49,
+      "discountPercent": 30,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://hempuli.itch.io/baba",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a6b1e1dc1dfb3654",
+      "title": "OBSCURA",
+      "description": "No one goes under the mountain without a reason.",
+      "store": "itch.io",
+      "originalPrice": 14.99,
+      "salePrice": 11.24,
+      "discountPercent": 25,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://rottenraccoons.itch.io/obscura",
+      "endDate": "2027-01-04",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-21T19:36:40.897Z",
       "currency": "USD"
     },
     {
@@ -918,26 +1069,6 @@
       "currency": "USD"
     },
     {
-      "id": "7b7fe198863d7dec",
-      "title": "PAPERENTS",
-      "description": "What's wrong with my parents?",
-      "store": "itch.io",
-      "originalPrice": 1,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://hell0-dirtty-games.itch.io/paperents",
-      "endDate": "2027-06-29",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
       "id": "5fa3cb8748511212",
       "title": "Sprout Valley",
       "description": "A simple casual game about harvesting and gathering resources",
@@ -951,25 +1082,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://zefrost.itch.io/sprout-valley",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "e061e95b8610698e",
-      "title": "Teachers. With Love on Vacation! (DLC)",
-      "description": "Enjoy a relaxing beach getaway with the school crew from Teachers. With Love and Passion!",
-      "store": "itch.io",
-      "originalPrice": 3.99,
-      "salePrice": 1.59,
-      "discountPercent": 60,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://honeybunny-of.itch.io/teachersbeach-dlc",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
@@ -1188,25 +1300,6 @@
       "currency": "USD"
     },
     {
-      "id": "a4b4cf8b2745d6e2",
-      "title": "her tears were my light",
-      "description": "a love story between time and space",
-      "store": "itch.io",
-      "originalPrice": 3,
-      "salePrice": 2.25,
-      "discountPercent": 25,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://nomnomnami.itch.io/her-tears-were-my-light",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
       "id": "de0b72f2f49d9986",
       "title": "Mesmalie",
       "description": "An occult narrative adventure game",
@@ -1361,25 +1454,6 @@
       "currency": "USD"
     },
     {
-      "id": "a9d40faf1e56670a",
-      "title": "DeCube",
-      "description": "A nostalgic incremental game where you mine whole planets down to their core.",
-      "store": "itch.io",
-      "originalPrice": 5.99,
-      "salePrice": 5.39,
-      "discountPercent": 10,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://bitemegames.itch.io/decube",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
       "id": "bb790bff409c06d8",
       "title": "Spare Parts: Episode 3",
       "description": "\"Find Your Place in Heaven\"",
@@ -1418,26 +1492,6 @@
       "currency": "USD"
     },
     {
-      "id": "9bca7a78407586d6",
-      "title": "Potion Hut",
-      "description": "Gather ingredients, brew potions, fulfill orders, and survive the chaos of running a witch's business.",
-      "store": "itch.io",
-      "originalPrice": 1.49,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://uberyeet.itch.io/potion-hut",
-      "endDate": "2026-12-20",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-16T19:43:10.395Z",
-      "currency": "USD"
-    },
-    {
       "id": "2f809af0ce51b039",
       "title": "Where Winter Crows Go",
       "description": "Would you risk living together with a stranger in an isolated cabin to avoid the freezing cold?",
@@ -1454,63 +1508,6 @@
       "endDate": "2027-01-01",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-16T19:43:10.395Z",
-      "currency": "USD"
-    },
-    {
-      "id": "671a2037c6ada93a",
-      "title": "Prairie Fire: Socialist Strategy Game",
-      "description": "Lead a protracted people's war against a semi-feudal dictatorship. Then, forge a new path. For the workers!",
-      "store": "itch.io",
-      "originalPrice": 9.99,
-      "salePrice": 4.99,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://eggfieldgames.itch.io/prairie-fire",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-16T19:43:10.395Z",
-      "currency": "USD"
-    },
-    {
-      "id": "81b02595cf0098e3",
-      "title": "Multi Purpose Wheel Incremental",
-      "description": "Rotate everything in this new spin on the Incremental genre!",
-      "store": "itch.io",
-      "originalPrice": 4.59,
-      "salePrice": 3.9,
-      "discountPercent": 15,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://tarpingames.itch.io/multi-purpose-wheel-incremental",
-      "endDate": "2026-12-29",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-16T19:43:10.395Z",
-      "currency": "USD"
-    },
-    {
-      "id": "d2a9dd5f59f46290",
-      "title": "Merry Crisis Visual Novel",
-      "description": "An intimate, character-driven romance visual novel about love, loss, and belonging.",
-      "store": "itch.io",
-      "originalPrice": 11.99,
-      "salePrice": 9.59,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://monsoon-games.itch.io/merry-crisis-vn",
-      "endDate": "2026-12-23",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-12T02:57:39.748Z",
       "currency": "USD"
     }
   ]
