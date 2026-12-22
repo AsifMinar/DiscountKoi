@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T19:36:40.897Z",
+  "updatedAt": "2026-12-22T17:18:36.328Z",
   "deals": [
     {
       "id": "1fa3475b9b0b5178",
@@ -822,6 +822,84 @@
       "ongoing": true
     },
     {
+      "id": "9bee1e1574867107",
+      "title": "Fear Assessment",
+      "description": "Take an assessment for fear-based torture methods",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://alexander-wiseman.itch.io/fear-assessment",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-22T17:18:36.328Z",
+      "currency": "USD"
+    },
+    {
+      "id": "1783e1b1c61b344e",
+      "title": "Dank Tomb",
+      "description": "Solve puzzles in dimly lit corridors and uncover the story of an ancient king gone mad.",
+      "store": "itch.io",
+      "originalPrice": 0,
+      "salePrice": 0,
+      "discountPercent": 60,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://krajzeg.itch.io/dank-tomb",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-22T17:18:36.328Z",
+      "currency": "USD"
+    },
+    {
+      "id": "0699d9132774a00c",
+      "title": "Exodus Checkmate",
+      "description": "Dating sim + First Person Dungeon Crawling? That's Exodus Checkmate for you.",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 5.99,
+      "discountPercent": 40,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ninjadalua.itch.io/exodus-checkmate",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-22T17:18:36.328Z",
+      "currency": "USD"
+    },
+    {
+      "id": "3223399f5d52ad44",
+      "title": "PilotError26 [EarlyAccess]",
+      "description": "",
+      "store": "itch.io",
+      "originalPrice": 3.99,
+      "salePrice": 2.99,
+      "discountPercent": 25,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://net-official.itch.io/pe26",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-22T17:18:36.328Z",
+      "currency": "USD"
+    },
+    {
       "id": "b4dfffc44994dfb3",
       "title": "Repurpose",
       "description": "A LGBT+ dating sim where you try to find meaning and love after death.",
@@ -1031,25 +1109,6 @@
       "currency": "USD"
     },
     {
-      "id": "cea8b0c1a5e0f730",
-      "title": "DEVIL'S LIMINAL",
-      "description": "A demon's pact, a final summer.",
-      "store": "itch.io",
-      "originalPrice": 13.99,
-      "salePrice": 9.79,
-      "discountPercent": 30,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://heptad.itch.io/devils-liminal",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-19T15:15:50.038Z",
-      "currency": "USD"
-    },
-    {
       "id": "6b9718e905d945af",
       "title": "Void Stranger",
       "description": "Place your faith and embrace the Void.",
@@ -1140,25 +1199,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://twoandahalfstudios.itch.io/beyond-the-bet-dlc",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "4c8ac8d0a4b8e144",
-      "title": "Tavern Talk [full]",
-      "description": "A Cozy Visual Novel Game",
-      "store": "itch.io",
-      "originalPrice": 17.99,
-      "salePrice": 8.99,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://gentle-troll.itch.io/tavern-talk",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
@@ -1256,44 +1296,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://npckc.itch.io/one-night-hot-springs",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "ce41697ef2e74d35",
-      "title": "Sternly Worded Adventures",
-      "description": "A rogue-like word-puzzle RPG.",
-      "store": "itch.io",
-      "originalPrice": 10,
-      "salePrice": 7,
-      "discountPercent": 30,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://the-balthazar.itch.io/sternly-worded-adventures",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "91c27674ca8e1fad",
-      "title": "Peripeteia",
-      "description": "an indie immersive sim",
-      "store": "itch.io",
-      "originalPrice": 24.99,
-      "salePrice": 17.99,
-      "discountPercent": 28,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://9thexodus.itch.io/peripeteia",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
