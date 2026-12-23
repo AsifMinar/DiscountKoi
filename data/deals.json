@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-22T17:18:36.328Z",
+  "updatedAt": "2026-12-23T16:56:04.555Z",
   "deals": [
+    {
+      "id": "111d7fb8b3774970",
+      "title": "Giant Tiger weekly flyer · Dec 23–29",
+      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Giant Tiger",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "other",
+      "location": "sudbury",
+      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
+      "startDate": "2026-12-23",
+      "endDate": "2026-12-29",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-23T16:56:04.555Z"
+    },
     {
       "id": "1fa3475b9b0b5178",
       "title": "Shoppers Drug Mart weekly flyer · Dec 19–25",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-23",
       "source": "flyer-links",
       "scrapedAt": "2026-12-17T16:09:19.477Z"
-    },
-    {
-      "id": "20b95aa8f78b8e60",
-      "title": "Giant Tiger weekly flyer · Dec 16–22",
-      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Giant Tiger",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "other",
-      "location": "sudbury",
-      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
-      "startDate": "2026-12-16",
-      "endDate": "2026-12-22",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-16T19:43:10.395Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,44 @@
       "ongoing": true
     },
     {
+      "id": "9ab36af7ab0c0466",
+      "title": "Super Lesbian Animal RPG",
+      "description": "Melody's decided to become a healer.",
+      "store": "itch.io",
+      "originalPrice": 15,
+      "salePrice": 7.5,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ponett.itch.io/slarpg",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-23T16:56:04.555Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a2a37e06f2a9e9a8",
+      "title": "Super Hexagon",
+      "description": "A minimal action game by Terry Cavanagh, with music by Chipzel.",
+      "store": "itch.io",
+      "originalPrice": 2.99,
+      "salePrice": 1.49,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://terrycavanagh.itch.io/super-hexagon",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-23T16:56:04.555Z",
+      "currency": "USD"
+    },
+    {
       "id": "9bee1e1574867107",
       "title": "Fear Assessment",
       "description": "Take an assessment for fear-based torture methods",
@@ -1263,25 +1301,6 @@
       "currency": "USD"
     },
     {
-      "id": "498cf76faa410226",
-      "title": "Forbidden Solitaire",
-      "description": "A card-slashing horror game about unearthing the contents of a cryptic 1995 CD-ROM that should have never existed.",
-      "store": "itch.io",
-      "originalPrice": 15.99,
-      "salePrice": 11.19,
-      "discountPercent": 30,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://nightsignalentertainment.itch.io/forbidden-solitaire",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
       "id": "a7f829a00dc0ea90",
       "title": "one night, hot springs",
       "description": "a young transgender woman goes to the hot springs.",
@@ -1450,25 +1469,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://nlch.itch.io/usuimo",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "bb790bff409c06d8",
-      "title": "Spare Parts: Episode 3",
-      "description": "\"Find Your Place in Heaven\"",
-      "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 13.49,
-      "discountPercent": 10,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://sopy.itch.io/spare-parts-episode-3",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
