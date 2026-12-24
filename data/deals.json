@@ -1,6 +1,102 @@
 {
-  "updatedAt": "2026-12-23T16:56:04.555Z",
+  "updatedAt": "2026-12-24T16:55:10.115Z",
   "deals": [
+    {
+      "id": "18e30e826f16349c",
+      "title": "Food Basics weekly flyer · Dec 24–30",
+      "description": "This week's Food Basics weekly flyer. Open it on Food Basics' site and choose your Greater Sudbury store to see local prices.",
+      "store": "Food Basics",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.foodbasics.ca/en/flyer",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-24T16:55:10.115Z"
+    },
+    {
+      "id": "3e1c22aba5f819d8",
+      "title": "Walmart weekly flyer · Dec 24–30",
+      "description": "This week's Walmart weekly flyer. Open it on Walmart's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Walmart",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "other",
+      "location": "sudbury",
+      "url": "https://www.walmart.ca/en/flyer",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-24T16:55:10.115Z"
+    },
+    {
+      "id": "78b6138d345c5f00",
+      "title": "Metro weekly flyer · Dec 24–30",
+      "description": "This week's Metro weekly flyer. Open it on Metro's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Metro",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.metro.ca/en/flyer",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-24T16:55:10.115Z"
+    },
+    {
+      "id": "b70daa94279f30d9",
+      "title": "Canadian Tire weekly deals · Dec 24–30",
+      "description": "This week's Canadian Tire weekly deals. Open it on Canadian Tire's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Canadian Tire",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "home",
+      "location": "sudbury",
+      "url": "https://www.canadiantire.ca/en/promotions/hot-deals.html",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-24T16:55:10.115Z"
+    },
+    {
+      "id": "dd28fecc5e9aeb3a",
+      "title": "No Frills weekly flyer · Dec 24–30",
+      "description": "This week's No Frills weekly flyer. Open it on No Frills' site and choose your Greater Sudbury store to see local prices.",
+      "store": "No Frills",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.nofrills.ca/en/deals/flyer",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-24T16:55:10.115Z"
+    },
+    {
+      "id": "de7c9b2d398f727c",
+      "title": "FreshCo weekly flyer · Dec 24–30",
+      "description": "This week's FreshCo weekly flyer. Open it on FreshCo's site and choose your Greater Sudbury store to see local prices.",
+      "store": "FreshCo",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "grocery",
+      "location": "sudbury",
+      "url": "https://www.freshco.com/flyer",
+      "startDate": "2026-12-24",
+      "endDate": "2026-12-30",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-24T16:55:10.115Z"
+    },
     {
       "id": "111d7fb8b3774970",
       "title": "Giant Tiger weekly flyer · Dec 23–29",
@@ -48,102 +144,6 @@
       "endDate": "2026-12-24",
       "source": "flyer-links",
       "scrapedAt": "2026-12-18T15:59:20.677Z"
-    },
-    {
-      "id": "3391e561a8c34bc7",
-      "title": "No Frills weekly flyer · Dec 17–23",
-      "description": "This week's No Frills weekly flyer. Open it on No Frills' site and choose your Greater Sudbury store to see local prices.",
-      "store": "No Frills",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.nofrills.ca/en/deals/flyer",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-17T16:09:19.477Z"
-    },
-    {
-      "id": "44cc47cd42cf4ec2",
-      "title": "FreshCo weekly flyer · Dec 17–23",
-      "description": "This week's FreshCo weekly flyer. Open it on FreshCo's site and choose your Greater Sudbury store to see local prices.",
-      "store": "FreshCo",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.freshco.com/flyer",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-17T16:09:19.477Z"
-    },
-    {
-      "id": "6908fa6d3c6ce0ae",
-      "title": "Food Basics weekly flyer · Dec 17–23",
-      "description": "This week's Food Basics weekly flyer. Open it on Food Basics' site and choose your Greater Sudbury store to see local prices.",
-      "store": "Food Basics",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.foodbasics.ca/en/flyer",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-17T16:09:19.477Z"
-    },
-    {
-      "id": "75cc7ba6eb541d25",
-      "title": "Walmart weekly flyer · Dec 17–23",
-      "description": "This week's Walmart weekly flyer. Open it on Walmart's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Walmart",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "other",
-      "location": "sudbury",
-      "url": "https://www.walmart.ca/en/flyer",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-17T16:09:19.477Z"
-    },
-    {
-      "id": "b5e2ee44ea49e05b",
-      "title": "Canadian Tire weekly deals · Dec 17–23",
-      "description": "This week's Canadian Tire weekly deals. Open it on Canadian Tire's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Canadian Tire",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "home",
-      "location": "sudbury",
-      "url": "https://www.canadiantire.ca/en/promotions/hot-deals.html",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-17T16:09:19.477Z"
-    },
-    {
-      "id": "b6c32f44a1d610b4",
-      "title": "Metro weekly flyer · Dec 17–23",
-      "description": "This week's Metro weekly flyer. Open it on Metro's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Metro",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "grocery",
-      "location": "sudbury",
-      "url": "https://www.metro.ca/en/flyer",
-      "startDate": "2026-12-17",
-      "endDate": "2026-12-23",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-17T16:09:19.477Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,45 @@
       "ongoing": true
     },
     {
+      "id": "7736d270709dff84",
+      "title": "That Christmas Night",
+      "description": "A short PSX horror game about a silent night and a blood-red Christmas!",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://redwolfstudios-deg.itch.io/that-christmas-night",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-24T16:55:10.115Z",
+      "currency": "USD"
+    },
+    {
+      "id": "4f85afe40dfd9ef9",
+      "title": "Love the Guard, Be the King (complete)",
+      "description": "The Kingdom and its future monarch are in your hands. The choice is yours. Love the Guard or be the king?",
+      "store": "itch.io",
+      "originalPrice": 7.99,
+      "salePrice": 6.39,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://ligianunes.itch.io/love-the-guard-be-the-king",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-24T16:55:10.115Z",
+      "currency": "USD"
+    },
+    {
       "id": "9ab36af7ab0c0466",
       "title": "Super Lesbian Animal RPG",
       "description": "Melody's decided to become a healer.",
@@ -874,26 +913,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://alexander-wiseman.itch.io/fear-assessment",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-22T17:18:36.328Z",
-      "currency": "USD"
-    },
-    {
-      "id": "1783e1b1c61b344e",
-      "title": "Dank Tomb",
-      "description": "Solve puzzles in dimly lit corridors and uncover the story of an ancient king gone mad.",
-      "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 60,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://krajzeg.itch.io/dank-tomb",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-22T17:18:36.328Z",
@@ -1237,26 +1256,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://twoandahalfstudios.itch.io/beyond-the-bet-dlc",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "618e5cc278f6d9ab",
-      "title": "Shattered Pixel Dungeon",
-      "description": "A roguelike dungeon crawler RPG that's simple to get into but hard to master!",
-      "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 50,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://shattered-pixel.itch.io/shattered-pixel-dungeon",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
