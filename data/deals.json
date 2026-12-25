@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-24T16:55:10.115Z",
+  "updatedAt": "2026-12-25T16:56:40.942Z",
   "deals": [
+    {
+      "id": "5472063f6246141f",
+      "title": "Best Buy weekly deals · Dec 25–31",
+      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Best Buy",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "electronics",
+      "location": "sudbury",
+      "url": "https://www.bestbuy.ca/en-ca/flyer",
+      "startDate": "2026-12-25",
+      "endDate": "2026-12-31",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-25T16:56:40.942Z"
+    },
     {
       "id": "18e30e826f16349c",
       "title": "Food Basics weekly flyer · Dec 24–30",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-25",
       "source": "flyer-links",
       "scrapedAt": "2026-12-19T15:15:50.038Z"
-    },
-    {
-      "id": "9d382ce2e926b53e",
-      "title": "Best Buy weekly deals · Dec 18–24",
-      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Best Buy",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "electronics",
-      "location": "sudbury",
-      "url": "https://www.bestbuy.ca/en-ca/flyer",
-      "startDate": "2026-12-18",
-      "endDate": "2026-12-24",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-18T15:59:20.677Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,44 @@
       "ongoing": true
     },
     {
+      "id": "9756ec5afeebd278",
+      "title": "Christmas In Our Fears [Extended]",
+      "description": "Filipino Christmas Found Footage Horror Game",
+      "store": "itch.io",
+      "originalPrice": 1,
+      "salePrice": 0.5,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://murushii.itch.io/christmas-in-our-fears-extended-version",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-25T16:56:40.942Z",
+      "currency": "USD"
+    },
+    {
+      "id": "2de6df78488f49de",
+      "title": "To All Ends (Beta)",
+      "description": "Run a nation in a world grown from a seed. Play on a flat map or a globe, solo or with friends.",
+      "store": "itch.io",
+      "originalPrice": 10,
+      "salePrice": 9.9,
+      "discountPercent": 1,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://thru2am.itch.io/to-all-ends",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-25T16:56:40.942Z",
+      "currency": "USD"
+    },
+    {
       "id": "7736d270709dff84",
       "title": "That Christmas Night",
       "description": "A short PSX horror game about a silent night and a blood-red Christmas!",
@@ -1008,25 +1046,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://futurecatgames.itch.io/oneshot",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-21T19:36:40.897Z",
-      "currency": "USD"
-    },
-    {
-      "id": "20e2ac54505014a9",
-      "title": "Anthology of the Killer",
-      "description": "History is a nightmare - - and loving it!!!",
-      "store": "itch.io",
-      "originalPrice": 6,
-      "salePrice": 3,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://thecatamites.itch.io/anthology-of-the-killer",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-21T19:36:40.897Z",
@@ -1314,25 +1333,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://npckc.itch.io/one-night-hot-springs",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-18T15:59:20.677Z",
-      "currency": "USD"
-    },
-    {
-      "id": "de0b72f2f49d9986",
-      "title": "Mesmalie",
-      "description": "An occult narrative adventure game",
-      "store": "itch.io",
-      "originalPrice": 8.99,
-      "salePrice": 6.74,
-      "discountPercent": 25,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://orbitaldot.itch.io/mesmalie",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-18T15:59:20.677Z",
