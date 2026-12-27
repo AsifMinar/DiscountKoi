@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T15:57:41.978Z",
+  "updatedAt": "2026-12-27T16:43:57.578Z",
   "deals": [
     {
       "id": "6b3acb109cf8c46a",
@@ -822,6 +822,104 @@
       "ongoing": true
     },
     {
+      "id": "20e2ac54505014a9",
+      "title": "Anthology of the Killer",
+      "description": "History is a nightmare - - and loving it!!!",
+      "store": "itch.io",
+      "originalPrice": 6,
+      "salePrice": 3,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://thecatamites.itch.io/anthology-of-the-killer",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-27T16:43:57.578Z",
+      "currency": "USD"
+    },
+    {
+      "id": "5dde1c025fe2caca",
+      "title": "SYNTAXIA",
+      "description": "A cozy horror game about bending reality.",
+      "store": "itch.io",
+      "originalPrice": 0,
+      "salePrice": 0,
+      "discountPercent": 50,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://spelkollektivet.itch.io/syntaxia",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-27T16:43:57.578Z",
+      "currency": "USD"
+    },
+    {
+      "id": "618e5cc278f6d9ab",
+      "title": "Shattered Pixel Dungeon",
+      "description": "A roguelike dungeon crawler RPG that's simple to get into but hard to master!",
+      "store": "itch.io",
+      "originalPrice": 0,
+      "salePrice": 0,
+      "discountPercent": 50,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://shattered-pixel.itch.io/shattered-pixel-dungeon",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-27T16:43:57.578Z",
+      "currency": "USD"
+    },
+    {
+      "id": "f5fab45092cc5e42",
+      "title": "Andromeda Six",
+      "description": "A sci-fi themed Visual Novel game.",
+      "store": "itch.io",
+      "originalPrice": 14.99,
+      "salePrice": 7.49,
+      "discountPercent": 50,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://wanderlust-games.itch.io/andromeda-six",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-27T16:43:57.578Z",
+      "currency": "USD"
+    },
+    {
+      "id": "6ef70b4406d7fd1f",
+      "title": "Ages of Conflict: World War Simulator",
+      "description": "Create a massive Free-For-All across multiple maps with Randomization, Statistics and History tracking",
+      "store": "itch.io",
+      "originalPrice": 6.99,
+      "salePrice": 5.24,
+      "discountPercent": 25,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://jokupelle.itch.io/ages-of-conflict",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-27T16:43:57.578Z",
+      "currency": "USD"
+    },
+    {
       "id": "a16ed57ce7f52a80",
       "title": "Super Benbo Quest: TURBO DELUXE on STEAM",
       "description": "THE LEGENDARY INDIE GAME OF ALL TIME, BANNED FROM STEAM SENCORED BY THE GOVT. BENBO QUEST ILLEGL CONTRABANT",
@@ -835,25 +933,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://thumbtack.itch.io/benboquest",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-26T15:57:41.978Z",
-      "currency": "USD"
-    },
-    {
-      "id": "767b50e6c0a34e17",
-      "title": "A Love Like Broken Glass",
-      "description": "His soul is fractured, his fate is sealed... Unless you have something to say about it!",
-      "store": "itch.io",
-      "originalPrice": 4.99,
-      "salePrice": 1.99,
-      "discountPercent": 60,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://devvayo.itch.io/a-love-like-broken-glass",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-26T15:57:41.978Z",
@@ -936,67 +1015,9 @@
       "currency": "USD"
     },
     {
-      "id": "7736d270709dff84",
-      "title": "That Christmas Night",
-      "description": "A short PSX horror game about a silent night and a blood-red Christmas!",
-      "store": "itch.io",
-      "originalPrice": 1,
-      "salePrice": 0,
-      "discountPercent": 100,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://redwolfstudios-deg.itch.io/that-christmas-night",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-24T16:55:10.115Z",
-      "currency": "USD"
-    },
-    {
-      "id": "4f85afe40dfd9ef9",
-      "title": "Love the Guard, Be the King (complete)",
-      "description": "The Kingdom and its future monarch are in your hands. The choice is yours. Love the Guard or be the king?",
-      "store": "itch.io",
-      "originalPrice": 7.99,
-      "salePrice": 6.39,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://ligianunes.itch.io/love-the-guard-be-the-king",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-24T16:55:10.115Z",
-      "currency": "USD"
-    },
-    {
-      "id": "9ab36af7ab0c0466",
-      "title": "Super Lesbian Animal RPG",
-      "description": "Melody's decided to become a healer.",
-      "store": "itch.io",
-      "originalPrice": 15,
-      "salePrice": 7.5,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://ponett.itch.io/slarpg",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-23T16:56:04.555Z",
-      "currency": "USD"
-    },
-    {
       "id": "9bee1e1574867107",
       "title": "Fear Assessment",
-      "description": "Take an assessment for fear-based torture methods",
+      "description": "Take an assessment for fear-based torture methods.",
       "store": "itch.io",
       "originalPrice": 1,
       "salePrice": 0,
@@ -1198,25 +1219,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://adamgryu.itch.io/a-short-hike",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-19T15:15:50.038Z",
-      "currency": "USD"
-    },
-    {
-      "id": "6b9718e905d945af",
-      "title": "Void Stranger",
-      "description": "Place your faith and embrace the Void.",
-      "store": "itch.io",
-      "originalPrice": 11.99,
-      "salePrice": 9.59,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://system-erasure.itch.io/void-stranger",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-19T15:15:50.038Z",
