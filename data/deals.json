@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T16:43:57.578Z",
+  "updatedAt": "2026-12-28T20:26:55.471Z",
   "deals": [
     {
       "id": "6b3acb109cf8c46a",
@@ -822,6 +822,44 @@
       "ongoing": true
     },
     {
+      "id": "de0b72f2f49d9986",
+      "title": "Mesmalie",
+      "description": "An occult narrative adventure game",
+      "store": "itch.io",
+      "originalPrice": 8.99,
+      "salePrice": 6.74,
+      "discountPercent": 25,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://orbitaldot.itch.io/mesmalie",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-28T20:26:55.471Z",
+      "currency": "USD"
+    },
+    {
+      "id": "76d7d93909bf05ed",
+      "title": "Mycopsychosys",
+      "description": "Survive the storm or become one with us",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 4.24,
+      "discountPercent": 15,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://delta-cat-studio.itch.io/mycopsychosys",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-28T20:26:55.471Z",
+      "currency": "USD"
+    },
+    {
       "id": "20e2ac54505014a9",
       "title": "Anthology of the Killer",
       "description": "History is a nightmare - - and loving it!!!",
@@ -835,26 +873,6 @@
       "category": "entertainment",
       "location": "ships-to-ontario",
       "url": "https://thecatamites.itch.io/anthology-of-the-killer",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-27T16:43:57.578Z",
-      "currency": "USD"
-    },
-    {
-      "id": "5dde1c025fe2caca",
-      "title": "SYNTAXIA",
-      "description": "A cozy horror game about bending reality.",
-      "store": "itch.io",
-      "originalPrice": 0,
-      "salePrice": 0,
-      "discountPercent": 50,
-      "dealType": [
-        "online",
-        "free"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://spelkollektivet.itch.io/syntaxia",
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-27T16:43:57.578Z",
@@ -974,25 +992,6 @@
       "endDate": "2027-01-08",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-26T15:57:41.978Z",
-      "currency": "USD"
-    },
-    {
-      "id": "9756ec5afeebd278",
-      "title": "Christmas In Our Fears [Extended]",
-      "description": "Filipino Christmas Found Footage Horror Game",
-      "store": "itch.io",
-      "originalPrice": 1,
-      "salePrice": 0.5,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://murushii.itch.io/christmas-in-our-fears-extended-version",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-25T16:56:40.942Z",
       "currency": "USD"
     },
     {
@@ -1191,9 +1190,9 @@
       "title": "CHORDOSIS",
       "description": "Cosmic Horror About Alien Abductions",
       "store": "itch.io",
-      "originalPrice": 14.99,
-      "salePrice": 7.49,
-      "discountPercent": 50,
+      "originalPrice": 19.99,
+      "salePrice": 7.99,
+      "discountPercent": 60,
       "dealType": [
         "online"
       ],
