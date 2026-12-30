@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-29T17:37:40.232Z",
+  "updatedAt": "2026-12-30T17:22:54.562Z",
   "deals": [
+    {
+      "id": "9cc252a797c8b527",
+      "title": "Giant Tiger weekly flyer · Dec 30 – Jan 5",
+      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Giant Tiger",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "other",
+      "location": "sudbury",
+      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
+      "startDate": "2026-12-30",
+      "endDate": "2027-01-05",
+      "source": "flyer-links",
+      "scrapedAt": "2026-12-30T17:22:54.562Z"
+    },
     {
       "id": "6b3acb109cf8c46a",
       "title": "Shoppers Drug Mart weekly flyer · Dec 26 – Jan 1",
@@ -128,22 +144,6 @@
       "endDate": "2026-12-30",
       "source": "flyer-links",
       "scrapedAt": "2026-12-24T16:55:10.115Z"
-    },
-    {
-      "id": "111d7fb8b3774970",
-      "title": "Giant Tiger weekly flyer · Dec 23–29",
-      "description": "This week's Giant Tiger weekly flyer. Open it on Giant Tiger's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Giant Tiger",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "other",
-      "location": "sudbury",
-      "url": "https://www.gianttiger.com/collections/flyers-and-deals",
-      "startDate": "2026-12-23",
-      "endDate": "2026-12-29",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-23T16:56:04.555Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,64 @@
       "ongoing": true
     },
     {
+      "id": "95464248c03814d1",
+      "title": "Nachtbahn",
+      "description": "A motorcycle ride on the autobahn + time trials",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 0,
+      "discountPercent": 100,
+      "dealType": [
+        "online",
+        "free"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://motatodev.itch.io/nachtbahn",
+      "endDate": "2026-12-30",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-30T17:22:54.562Z",
+      "currency": "USD"
+    },
+    {
+      "id": "a64b3f6528fcde5d",
+      "title": "Death Crown — itch.io edition",
+      "description": "Death Crown is a minimalistic RTS in 1bit style, where you will be Death sheself.",
+      "store": "itch.io",
+      "originalPrice": 9.99,
+      "salePrice": 0.99,
+      "discountPercent": 90,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://co5monaut.itch.io/death-crown",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-30T17:22:54.562Z",
+      "currency": "USD"
+    },
+    {
+      "id": "767b50e6c0a34e17",
+      "title": "A Love Like Broken Glass",
+      "description": "His soul is fractured, his fate is sealed... Unless you have something to say about it!",
+      "store": "itch.io",
+      "originalPrice": 4.99,
+      "salePrice": 1.99,
+      "discountPercent": 60,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://devvayo.itch.io/a-love-like-broken-glass",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2026-12-30T17:22:54.562Z",
+      "currency": "USD"
+    },
+    {
       "id": "f8ab9bfca9bd0d83",
       "title": "Brütal Legend",
       "description": "Brütal Legend is an action-adventure that marries visceral action combat with open-world freedom.",
@@ -836,44 +894,6 @@
       "location": "ships-to-ontario",
       "url": "https://doublefine.itch.io/brutal-legend",
       "endDate": "2027-01-04",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-29T17:37:40.232Z",
-      "currency": "USD"
-    },
-    {
-      "id": "2acdcd5371249db5",
-      "title": "The Manufacturer: Arms and Industry",
-      "description": "Build military equipment and watch how they change the world!",
-      "store": "itch.io",
-      "originalPrice": 5,
-      "salePrice": 2.5,
-      "discountPercent": 50,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://camgwb.itch.io/the-manufacturer-arms-and-industry",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-29T17:37:40.232Z",
-      "currency": "USD"
-    },
-    {
-      "id": "47a0f75a011716e3",
-      "title": "Good Boy!",
-      "description": "He's a really good boy... and so is his dog!",
-      "store": "itch.io",
-      "originalPrice": 2.99,
-      "salePrice": 2.24,
-      "discountPercent": 25,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://lunamakaio.itch.io/good-boy",
-      "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-29T17:37:40.232Z",
       "currency": "USD"
@@ -991,25 +1011,6 @@
       "endDate": "2027-01-08",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-26T15:57:41.978Z",
-      "currency": "USD"
-    },
-    {
-      "id": "2de6df78488f49de",
-      "title": "To All Ends (Beta)",
-      "description": "Run a nation in a world grown from a seed. Play on a flat map or a globe, solo or with friends.",
-      "store": "itch.io",
-      "originalPrice": 10,
-      "salePrice": 9.9,
-      "discountPercent": 1,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://thru2am.itch.io/to-all-ends",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-25T16:56:40.942Z",
       "currency": "USD"
     },
     {
