@@ -1,6 +1,22 @@
 {
-  "updatedAt": "2026-12-31T17:36:57.661Z",
+  "updatedAt": "2027-01-01T17:48:58.406Z",
   "deals": [
+    {
+      "id": "9898ceb660351b2c",
+      "title": "Best Buy weekly deals · Jan 1–7",
+      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
+      "store": "Best Buy",
+      "dealType": [
+        "in-store"
+      ],
+      "category": "electronics",
+      "location": "sudbury",
+      "url": "https://www.bestbuy.ca/en-ca/flyer",
+      "startDate": "2027-01-01",
+      "endDate": "2027-01-07",
+      "source": "flyer-links",
+      "scrapedAt": "2027-01-01T17:48:58.406Z"
+    },
     {
       "id": "45c5ca12f970359a",
       "title": "No Frills weekly flyer · Dec 31 – Jan 6",
@@ -128,22 +144,6 @@
       "endDate": "2027-01-01",
       "source": "flyer-links",
       "scrapedAt": "2026-12-26T15:57:41.978Z"
-    },
-    {
-      "id": "5472063f6246141f",
-      "title": "Best Buy weekly deals · Dec 25–31",
-      "description": "This week's Best Buy weekly deals. Open it on Best Buy's site and choose your Greater Sudbury store to see local prices.",
-      "store": "Best Buy",
-      "dealType": [
-        "in-store"
-      ],
-      "category": "electronics",
-      "location": "sudbury",
-      "url": "https://www.bestbuy.ca/en-ca/flyer",
-      "startDate": "2026-12-25",
-      "endDate": "2026-12-31",
-      "source": "flyer-links",
-      "scrapedAt": "2026-12-25T16:56:40.942Z"
     },
     {
       "id": "0091dd236e44ae70",
@@ -822,6 +822,25 @@
       "ongoing": true
     },
     {
+      "id": "311b74f2670cf0df",
+      "title": "Empty Box:空盒子",
+      "description": "...HE SEES YOU?",
+      "store": "itch.io",
+      "originalPrice": 2.99,
+      "salePrice": 2.39,
+      "discountPercent": 20,
+      "dealType": [
+        "online"
+      ],
+      "category": "entertainment",
+      "location": "ships-to-ontario",
+      "url": "https://mimu2026.itch.io/empty-box",
+      "endDate": "2027-01-05",
+      "source": "itch-io-sales",
+      "scrapedAt": "2027-01-01T17:48:58.406Z",
+      "currency": "USD"
+    },
+    {
       "id": "8d15f7abd4e210f5",
       "title": "Glory Hunters",
       "description": "Action-Adventure RPG like no other! Ready for the hunt? Game Boy / Analogue pocket",
@@ -972,44 +991,6 @@
       "endDate": "2027-01-05",
       "source": "itch-io-sales",
       "scrapedAt": "2026-12-27T16:43:57.578Z",
-      "currency": "USD"
-    },
-    {
-      "id": "d5c9f46da8eef325",
-      "title": "Keepsake County",
-      "description": "A midwestern stealth game",
-      "store": "itch.io",
-      "originalPrice": 24.99,
-      "salePrice": 17.49,
-      "discountPercent": 30,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://forwardinstinct.itch.io/keepsake-county",
-      "endDate": "2027-01-05",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-26T15:57:41.978Z",
-      "currency": "USD"
-    },
-    {
-      "id": "a8a11d42b43dfb8e",
-      "title": "Insomnia: A Christmas Special",
-      "description": "A winter-themed standalone visual novel featuring Jeffrey Woods and Liu Woods.",
-      "store": "itch.io",
-      "originalPrice": 2.49,
-      "salePrice": 1.99,
-      "discountPercent": 20,
-      "dealType": [
-        "online"
-      ],
-      "category": "entertainment",
-      "location": "ships-to-ontario",
-      "url": "https://mcryxstudios.itch.io/insomnia-christmas",
-      "endDate": "2027-01-08",
-      "source": "itch-io-sales",
-      "scrapedAt": "2026-12-26T15:57:41.978Z",
       "currency": "USD"
     },
     {
